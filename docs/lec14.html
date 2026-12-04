@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 14 Parameters of Thin Modules, I | Lecture Note on Terwilliger Algebra</title>
   <meta name="description" content="This is a lecture note using the bookdown package. The output format for this example is bookdown::gitbook." />
-  <meta name="generator" content="bookdown 0.34 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 14 Parameters of Thin Modules, I | Lecture Note on Terwilliger Algebra" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="P. Terwilliger, edited by H. Suzuki" />
 
 
-<meta name="date" content="2023-07-07" />
+<meta name="date" content="2026-12-04" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -118,7 +118,7 @@ div.csl-indent {
 <li class="chapter" data-level="13" data-path="lec13.html"><a href="lec13.html"><i class="fa fa-check"></i><b>13</b> Modules of a DRG</a></li>
 <li class="chapter" data-level="14" data-path="lec14.html"><a href="lec14.html"><i class="fa fa-check"></i><b>14</b> Parameters of Thin Modules, I</a></li>
 <li class="chapter" data-level="15" data-path="lec15.html"><a href="lec15.html"><i class="fa fa-check"></i><b>15</b> Parameters of Thin Modules, II</a></li>
-<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modoles of a DRG</a></li>
+<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modules of a DRG</a></li>
 <li class="chapter" data-level="17" data-path="lec17.html"><a href="lec17.html"><i class="fa fa-check"></i><b>17</b> Association Schemes</a></li>
 <li class="chapter" data-level="18" data-path="lec18.html"><a href="lec18.html"><i class="fa fa-check"></i><b>18</b> Polynomial Schemes</a></li>
 <li class="chapter" data-level="19" data-path="lec19.html"><a href="lec19.html"><i class="fa fa-check"></i><b>19</b> Commutative Association Schemes</a></li>
@@ -129,13 +129,13 @@ div.csl-indent {
 <li class="chapter" data-level="24" data-path="lec24.html"><a href="lec24.html"><i class="fa fa-check"></i><b>24</b> Balanced Conditions, I</a></li>
 <li class="chapter" data-level="25" data-path="lec25.html"><a href="lec25.html"><i class="fa fa-check"></i><b>25</b> Balanced Conditions, II</a></li>
 <li class="chapter" data-level="26" data-path="lec26.html"><a href="lec26.html"><i class="fa fa-check"></i><b>26</b> Representation Diagrams</a></li>
-<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>-and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
+<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>- and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
 <li class="chapter" data-level="28" data-path="lec28.html"><a href="lec28.html"><i class="fa fa-check"></i><b>28</b> The First Eigenspace of a <span class="math inline">\(Q\)</span>-DRG</a></li>
 <li class="chapter" data-level="29" data-path="lec29.html"><a href="lec29.html"><i class="fa fa-check"></i><b>29</b> Tridiagonal Pair <span class="math inline">\(A, A^*\)</span></a></li>
 <li class="chapter" data-level="30" data-path="lec30.html"><a href="lec30.html"><i class="fa fa-check"></i><b>30</b> <span class="math inline">\(R, F, L\)</span> Matrices</a></li>
 <li class="chapter" data-level="31" data-path="lec31.html"><a href="lec31.html"><i class="fa fa-check"></i><b>31</b> The “Inverse” of <span class="math inline">\(R\)</span></a></li>
 <li class="chapter" data-level="32" data-path="lec32.html"><a href="lec32.html"><i class="fa fa-check"></i><b>32</b> Irreducible Modules of Endpoint <span class="math inline">\(i\)</span></a></li>
-<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstitutent</a></li>
+<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstituent</a></li>
 <li class="chapter" data-level="34" data-path="lec34.html"><a href="lec34.html"><i class="fa fa-check"></i><b>34</b> Modules of Endpoint One</a></li>
 <li class="chapter" data-level="35" data-path="lec35.html"><a href="lec35.html"><i class="fa fa-check"></i><b>35</b> <span class="math inline">\(\dim E\)</span><sub>1</sub><sup>*</sup><span class="math inline">\(TE\)</span><sub>1</sub><sup>*</sup> <span class="math inline">\(\leq 5\)</span></a></li>
 <li class="chapter" data-level="36" data-path="lec36.html"><a href="lec36.html"><i class="fa fa-check"></i><b>36</b> Dual Endpoint</a></li>
@@ -182,7 +182,7 @@ div.csl-indent {
 \hline
 &amp; \text{Case DR}  &amp; \text{Case DBR} \\
 \hline
-\text{valency} k_x &amp; k &amp; \begin{cases} k^+ &amp; \text{ if } x\in X^+\\
+\text{valency } k_x &amp; k &amp; \begin{cases} k^+ &amp; \text{ if } x\in X^+\\
 k^- &amp; \text{ if } x\in X^-\end{cases}\\
 x\text{-diameter } D_x &amp; D &amp; \begin{cases} D^+ &amp; \text{ if } x\in X^+\\
 D^- &amp; \text{ if } x\in X^-\end{cases}\\
@@ -195,7 +195,7 @@ b_i^- &amp; \text{ if } x\in X^-\end{cases}\\
 \text{int. number }a_i(x) &amp; a_i &amp; 0\\
 \hline
 \end{array}\]</span></p>
-<p>Call <span class="math inline">\(m\)</span>, <span class="math inline">\(m^{\pm 1}\)</span> the measure of <span class="math inline">\(\Gamma\)</span>.</p>
+<p>Call <span class="math inline">\(m\)</span>, <span class="math inline">\(m^{\pm}\)</span> the measure of <span class="math inline">\(\Gamma\)</span>.</p>
 </div>
 <p>Assume <span class="math inline">\(\Gamma = (X, E)\)</span> is distance-regular.</p>
 <p>To what extent do <span class="math inline">\(a_i\)</span>’s, <span class="math inline">\(b_i\)</span>’s and <span class="math inline">\(c_i\)</span>’s determine the structure of irreducible <span class="math inline">\(T(x)\)</span>-modules? In general, the following hold.</p>
@@ -206,11 +206,11 @@ b_i^- &amp; \text{ if } x\in X^-\end{cases}\\
 <div class="line-block"><span class="math inline">\(\quad (ib)\)</span> <span class="math inline">\(m_W(\theta) = m(\theta)f_W(\theta)\)</span> for every <span class="math inline">\(\theta\in \mathbb{R}\)</span>, where <span class="math inline">\(m\)</span> is the measure of <span class="math inline">\(\Gamma\)</span>.</div>
 <p>Moreover, <span class="math inline">\(f_W\in \mathbb{R}[\lambda]\)</span>, and</p>
 <div class="line-block"><span class="math inline">\((ii)\)</span> <span class="math inline">\(\deg f_W \leq 2r\)</span>.<br />
-<span class="math inline">\((iii)\)</span> For all eigenvalues <span class="math inline">\(\theta_i\)</span> of <span class="math inline">\(\Gamma\)</span>, <span class="math inline">\(\lambda - \theta_i\)</span> is a factor of <span class="math inline">\(f_W\)</span> whenever, <span class="math inline">\(E_iW = 0\)</span>.</div>
+<span class="math inline">\((iii)\)</span> For all eigenvalues <span class="math inline">\(\theta_i\)</span> of <span class="math inline">\(\Gamma\)</span>, <span class="math inline">\(\lambda - \theta_i\)</span> is a factor of <span class="math inline">\(f_W\)</span> whenever <span class="math inline">\(E_iW = 0\)</span>.</div>
 <p>In particular, <span class="math inline">\(2r-D+d\geq 0\)</span>.</p>
 </div>
 <div class="proof">
-<p><span id="unlabeled-div-34" class="proof"><em>Proof</em>. </span>Let <span class="math inline">\(\theta_0, \ldots, \theta_D\)</span> denote distinct eigenvalues of <span class="math inline">\(\Gamma\)</span>. Then <span class="math inline">\(m(\theta_i) \neq 0\)</span> <span class="math inline">\((0\leq i\leq D)\)</span> by Proposition <a href="lec13.html#prp:dim-diameter">13.1</a>.</p>
+<p><span id="unlabeled-div-34" class="proof"><em>Proof</em>. </span>Let <span class="math inline">\(\theta_0, \ldots, \theta_D\)</span> denote the distinct eigenvalues of <span class="math inline">\(\Gamma\)</span>. Then <span class="math inline">\(m(\theta_i) \neq 0\)</span> <span class="math inline">\((0\leq i\leq D)\)</span> by Proposition <a href="lec13.html#prp:dim-diameter">13.1</a>.</p>
 <p>There exists a unique <span class="math inline">\(f_W\in \mathbb{C}[\lambda]\)</span> with <span class="math inline">\(\deg f_W\leq D\)</span> such that
 <span class="math display">\[f_W(\theta_i) = \frac{m_W(\theta_i)}{m(\theta_i)} \quad (0\leq i\leq D)\]</span>
 by polynomial interpolation.</p>
@@ -218,11 +218,11 @@ by polynomial interpolation.</p>
 <span class="math display">\[\theta_0, \ldots, \theta_D\in \mathbb{R} \quad \text{and}\quad f_W(\theta_0), \ldots, f_W(\theta_D) \in \mathbb{R}.\]</span></p>
 <p><span class="math inline">\((ii)\)</span> Without loss of generality, we may assume <span class="math inline">\(r &lt; D/2\)</span>, else trivial.</p>
 <p>Pick <span class="math inline">\(0\neq w \in E^*_r(x)W\)</span>.
-<span class="math display">\[w = \sum_{y\in W, \partial(x,y) = r}\alpha_y\hat{y} \quad \text{ for some } \; \alpha_y\in \mathbb{C}.\]</span>
+<span class="math display">\[w = \sum_{y\in X, \partial(x,y) = r}\alpha_y\hat{y} \quad \text{ for some } \; \alpha_y\in \mathbb{C}.\]</span>
 Pick <span class="math inline">\(y\in X\)</span> such that <span class="math inline">\(\alpha_y\neq 0\)</span>.</p>
-<p>Set <span class="math inline">\(W&#39;\)</span> be the trivial <span class="math inline">\(T(y)\)</span>-module. (<span class="math inline">\(\langle w, \hat{y}\rangle \neq 0, \text{ as } W\not\bot W&#39;\)</span>.)
+<p>Let <span class="math inline">\(W&#39;\)</span> be the trivial <span class="math inline">\(T(y)\)</span>-module. (<span class="math inline">\(W\not\bot W&#39;\)</span>, as <span class="math inline">\(\langle w, \hat{y}\rangle \neq 0\)</span>.)
 <span class="math display">\[r&#39; = 0, \quad m&#39; = m, \quad \Delta = r.\]</span></p>
-<p>Apply Theorem <a href="lec12.html#thm:two-thin-modules">12.1</a>, we have
+<p>Applying Theorem <a href="lec12.html#thm:two-thin-modules">12.1</a>, we have
 <span class="math display">\[\begin{align}
 \deg p &amp; \leq \Delta - r&#39; + r = 2r, \quad p\neq 0\\
 \deg p&#39; &amp; \leq \Delta - r + r&#39; = 0 , \quad p&#39;\neq 0.
@@ -234,7 +234,7 @@ and <span class="math inline">\(p/\bar{p}&#39;\)</span> satisfies the conditions
 <span class="math display">\[\left(\frac{p(\theta)}{\bar{p}&#39;(\theta)} = \frac{m_W(\theta)}{m(\theta)}\right)\]</span></p>
 <p><span class="math inline">\((iii)\)</span>
 <span class="math display">\[E_iW = 0 \Rightarrow m_W(\theta_i) = 0 \Rightarrow f_W(\theta_i) = 0.\]</span>
-that is, <span class="math inline">\(E_iW = 0\)</span>. Hence <span class="math inline">\(\theta_i\)</span> is a root of <span class="math inline">\(f_W(\lambda) = 0\)</span>.
+Hence <span class="math inline">\(\theta_i\)</span> is a root of <span class="math inline">\(f_W(\lambda) = 0\)</span>.
 So,
 <span class="math display">\[2r \geq \deg f_W \geq |\{\theta_i\mid E_iW = 0\}| = D-d.\]</span>
 Hence,
@@ -246,7 +246,7 @@ This proves the assertions.</p>
 <span class="math display">\[k = \theta_0 &gt; \theta_1 &gt; \cdots &gt; \theta_D.\]</span>
 Pick <span class="math inline">\(x\in X\)</span>. Let
 <span class="math inline">\(W\)</span> be a thin irreducible <span class="math inline">\(T(x)\)</span>-module with endpoint <span class="math inline">\(r = 1\)</span>, diameter <span class="math inline">\(d\)</span> and measure <span class="math inline">\(m_W = mf_W\)</span>.
-Then one fo the following cases <span class="math inline">\((i)-(iv)\)</span> occurs.</p>
+Then one of the following cases <span class="math inline">\((i)-(iv)\)</span> occurs.</p>
 <p><span class="math display">\[\begin{array}{|c|c|c|c|}
 \hline
 \text{Case} &amp; d  &amp; f_W(\lambda) &amp; a_0(W) \\
@@ -260,7 +260,7 @@ Then one fo the following cases <span class="math inline">\((i)-(iv)\)</span> oc
 for some <span class="math inline">\(\beta\in \mathbb{R}\)</span> with <span class="math inline">\(\beta\in (-\infty, \theta_D) \cup (\theta_1, \infty)\)</span>.
 Moreover, the isomorphism class of <span class="math inline">\(W\)</span> is determined by <span class="math inline">\(a_0(W)\)</span>.</p>
 </div>
-<p><strong>Note.</strong> By <span class="math inline">\((iii)\)</span>, the possible “shapes” of a thin irreducible <span class="math inline">\(T(x)\)</span>-modules are:
+<p><strong>Note.</strong> By <span class="math inline">\((iii)\)</span>, the possible “shapes” of thin irreducible <span class="math inline">\(T(x)\)</span>-modules are:
 <span class="math display">\[\begin{align}
 r = 0 &amp; \quad d = D,\\
 r = 1 &amp; \quad d = D-1,\\
@@ -288,42 +288,42 @@ r = 1 &amp; \quad d = D-2.
 <script>
 gitbook.require(["gitbook"], function(gitbook) {
 gitbook.start({
-"sharing": {
-"github": false,
-"facebook": true,
-"twitter": true,
-"linkedin": false,
-"weibo": false,
-"instapaper": false,
-"vk": false,
-"whatsapp": false,
-"all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
-},
-"fontsettings": {
-"theme": "white",
-"family": "sans",
-"size": 2
-},
-"edit": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/14-lecture14.Rmd",
-"text": "Edit"
-},
-"history": {
-"link": null,
-"text": null
-},
-"view": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/master/14-lecture14.Rmd",
-"text": null
-},
-"download": ["t-algebra.pdf"],
-"search": {
-"engine": "fuse",
-"options": null
-},
-"toc": {
-"collapse": "subsection"
-}
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/14-lecture14.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/master/14-lecture14.Rmd",
+    "text": null
+  },
+  "download": ["t-algebra.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
 });
 });
 </script>

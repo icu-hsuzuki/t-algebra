@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 10 Thin \(T\)-Module, II | Lecture Note on Terwilliger Algebra</title>
   <meta name="description" content="This is a lecture note using the bookdown package. The output format for this example is bookdown::gitbook." />
-  <meta name="generator" content="bookdown 0.34 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 10 Thin \(T\)-Module, II | Lecture Note on Terwilliger Algebra" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="P. Terwilliger, edited by H. Suzuki" />
 
 
-<meta name="date" content="2023-07-07" />
+<meta name="date" content="2026-12-04" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -118,7 +118,7 @@ div.csl-indent {
 <li class="chapter" data-level="13" data-path="lec13.html"><a href="lec13.html"><i class="fa fa-check"></i><b>13</b> Modules of a DRG</a></li>
 <li class="chapter" data-level="14" data-path="lec14.html"><a href="lec14.html"><i class="fa fa-check"></i><b>14</b> Parameters of Thin Modules, I</a></li>
 <li class="chapter" data-level="15" data-path="lec15.html"><a href="lec15.html"><i class="fa fa-check"></i><b>15</b> Parameters of Thin Modules, II</a></li>
-<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modoles of a DRG</a></li>
+<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modules of a DRG</a></li>
 <li class="chapter" data-level="17" data-path="lec17.html"><a href="lec17.html"><i class="fa fa-check"></i><b>17</b> Association Schemes</a></li>
 <li class="chapter" data-level="18" data-path="lec18.html"><a href="lec18.html"><i class="fa fa-check"></i><b>18</b> Polynomial Schemes</a></li>
 <li class="chapter" data-level="19" data-path="lec19.html"><a href="lec19.html"><i class="fa fa-check"></i><b>19</b> Commutative Association Schemes</a></li>
@@ -129,13 +129,13 @@ div.csl-indent {
 <li class="chapter" data-level="24" data-path="lec24.html"><a href="lec24.html"><i class="fa fa-check"></i><b>24</b> Balanced Conditions, I</a></li>
 <li class="chapter" data-level="25" data-path="lec25.html"><a href="lec25.html"><i class="fa fa-check"></i><b>25</b> Balanced Conditions, II</a></li>
 <li class="chapter" data-level="26" data-path="lec26.html"><a href="lec26.html"><i class="fa fa-check"></i><b>26</b> Representation Diagrams</a></li>
-<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>-and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
+<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>- and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
 <li class="chapter" data-level="28" data-path="lec28.html"><a href="lec28.html"><i class="fa fa-check"></i><b>28</b> The First Eigenspace of a <span class="math inline">\(Q\)</span>-DRG</a></li>
 <li class="chapter" data-level="29" data-path="lec29.html"><a href="lec29.html"><i class="fa fa-check"></i><b>29</b> Tridiagonal Pair <span class="math inline">\(A, A^*\)</span></a></li>
 <li class="chapter" data-level="30" data-path="lec30.html"><a href="lec30.html"><i class="fa fa-check"></i><b>30</b> <span class="math inline">\(R, F, L\)</span> Matrices</a></li>
 <li class="chapter" data-level="31" data-path="lec31.html"><a href="lec31.html"><i class="fa fa-check"></i><b>31</b> The “Inverse” of <span class="math inline">\(R\)</span></a></li>
 <li class="chapter" data-level="32" data-path="lec32.html"><a href="lec32.html"><i class="fa fa-check"></i><b>32</b> Irreducible Modules of Endpoint <span class="math inline">\(i\)</span></a></li>
-<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstitutent</a></li>
+<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstituent</a></li>
 <li class="chapter" data-level="34" data-path="lec34.html"><a href="lec34.html"><i class="fa fa-check"></i><b>34</b> Modules of Endpoint One</a></li>
 <li class="chapter" data-level="35" data-path="lec35.html"><a href="lec35.html"><i class="fa fa-check"></i><b>35</b> <span class="math inline">\(\dim E\)</span><sub>1</sub><sup>*</sup><span class="math inline">\(TE\)</span><sub>1</sub><sup>*</sup> <span class="math inline">\(\leq 5\)</span></a></li>
 <li class="chapter" data-level="36" data-path="lec36.html"><a href="lec36.html"><i class="fa fa-check"></i><b>36</b> Dual Endpoint</a></li>
@@ -177,19 +177,19 @@ div.csl-indent {
 <p>Let <span class="math inline">\(\Gamma = (X, E)\)</span> be any graph.</p>
 <p>Fix a vertex <span class="math inline">\(x\in X\)</span>. Let <span class="math inline">\(E^*_i \equiv E^*_i(x)\)</span>, <span class="math inline">\(T\equiv T(x)\)</span>, the subconstituent algebra over <span class="math inline">\(\mathbb{C}\)</span>, and <span class="math inline">\(V = \mathbb{C}^{|X|}\)</span> the standard module.</p>
 <div class="lemma">
-<p><span id="lem:orthogonality" class="lemma"><strong>Lemma 10.1  </strong></span>With above notation, let <span class="math inline">\(W\)</span> denote a thin irreducible <span class="math inline">\(T(x)\)</span>-module with endpoint <span class="math inline">\(r\)</span> and diameter <span class="math inline">\(d\)</span>. Let
+<p><span id="lem:orthogonality" class="lemma"><strong>Lemma 10.1  </strong></span>With the above notation, let <span class="math inline">\(W\)</span> denote a thin irreducible <span class="math inline">\(T(x)\)</span>-module with endpoint <span class="math inline">\(r\)</span> and diameter <span class="math inline">\(d\)</span>. Let
 <span class="math display">\[\begin{align}
 a_i &amp; = a_i(W) \quad (0\leq i \leq d)\\
 x_i &amp; = x_i(W) \quad (1\leq i \leq d)\\
 p_i &amp; = p_i(W) \quad (0\leq i \leq d+1)
 \end{align}\]</span>
-be from Lemma <a href="lec9.html#lem:thin-module-structure">9.1</a>, and measure <span class="math inline">\(m = m_W\)</span>.
+be from Lemma <a href="lec9.html#lem:thin-module-structure">9.1</a>, and let <span class="math inline">\(m = m_W\)</span> be the measure.
 Then,</p>
 <div class="line-block"><span class="math inline">\((i)\)</span> <span class="math inline">\(p_0, \ldots, p_{d+1}\)</span> are orthogonal with respect to <span class="math inline">\(m\)</span>, i.e.,</div>
 <p><span class="math display">\[\sum_{\theta\in \mathbb{R}}p_i(\theta)p_j(\theta)m(\theta) = \delta_{ij}x_1x_2\cdots x_i \quad (0\leq i,j\leq d+1) \text{ with }\; x_{d+1}=0.\]</span></p>
 <div class="line-block"><span class="math inline">\(\quad (ia)\)</span> <span class="math inline">\({\displaystyle \sum_{\theta\in \mathbb{R}}p_i(\theta)^2m(\theta) = x_1\cdots x_i \quad (0\leq i\leq d)}\)</span>.</div>
-<div class="line-block"><span class="math inline">\(\quad (iia)\)</span> <span class="math inline">\({\displaystyle \sum_{\theta\in \mathbb{R}}m(\theta) = 1}\)</span>.</div>
-<div class="line-block"><span class="math inline">\(\quad (iiia)\)</span> <span class="math inline">\({\displaystyle \sum_{\theta\in \mathbb{R}}p_i(\theta)^2\theta m(\theta) = x_1\cdots x_ia_i \quad (0\leq i\leq d)}\)</span>.</div>
+<div class="line-block"><span class="math inline">\(\quad (ib)\)</span> <span class="math inline">\({\displaystyle \sum_{\theta\in \mathbb{R}}m(\theta) = 1}\)</span>.</div>
+<div class="line-block"><span class="math inline">\(\quad (ii)\)</span> <span class="math inline">\({\displaystyle \sum_{\theta\in \mathbb{R}}p_i(\theta)^2\theta m(\theta) = x_1\cdots x_ia_i \quad (0\leq i\leq d)}\)</span>.</div>
 </div>
 <div class="proof">
 <p><span id="unlabeled-div-22" class="proof"><em>Proof</em>. </span>Pick <span class="math inline">\(0\neq w_0\in E^*_rW\)</span>. Set
@@ -219,14 +219,14 @@ as <span class="math inline">\(a_i\in \mathbb{R}\)</span> by Lemma <a href="lec9
 <span class="math display">\[\begin{align}
 \langle w_i, Aw_i\rangle &amp; = \langle p_i(A)w_0, Ap_i(A)w_0\rangle \\
 &amp; = \left\langle p_i(A)\left(\sum_{\ell=0}^R E_\ell\right)w_0, A p_i(A)\left(\sum_{\ell=0}^R E_\ell\right)w_0\right\rangle &amp;&amp; (\text{ as in $(i)$})\\
-&amp; = \sum_{\ell = 0}^D p_i(\theta_\ell)^2 \theta_\ell \|E_\ell w_0\|^2\\
+&amp; = \sum_{\ell = 0}^R p_i(\theta_\ell)^2 \theta_\ell \|E_\ell w_0\|^2\\
 &amp; = \sum_{\theta\in \mathbb{R}}p_i(\theta)^2\theta m(\theta)\|w_0\|^2.
 \end{align}\]</span>
 Thus, we have <span class="math inline">\((ii)\)</span>.</p>
 </div>
 <div class="lemma">
-<p><span id="lem:determined-by-m" class="lemma"><strong>Lemma 10.2  </strong></span>With above notation, let
-<span class="math inline">\(W\)</span> be a thin irreducible <span class="math inline">\(T(x)\)</span>-module with measure <span class="math inline">\(m\)</span>. Then <span class="math inline">\(m\)</span> determines diameter <span class="math inline">\(d(W)\)</span>,
+<p><span id="lem:determined-by-m" class="lemma"><strong>Lemma 10.2  </strong></span>With the above notation, let
+<span class="math inline">\(W\)</span> be a thin irreducible <span class="math inline">\(T(x)\)</span>-module with measure <span class="math inline">\(m\)</span>. Then <span class="math inline">\(m\)</span> determines the diameter <span class="math inline">\(d(W)\)</span>,
 <span class="math display">\[\begin{align}
 a_i &amp; = a_i(W) \quad (0\leq i\leq d)\\
 x_i &amp; = x_i(W) \quad (1\leq i\leq d)\\
@@ -241,7 +241,7 @@ Hence <span class="math inline">\(m\)</span> determines <span class="math inline
 &amp; \sum_{\theta\in\mathbb{R}}m(\theta) = 1 &amp;&amp; p_0 =1.\\
 &amp; \sum_{\theta\in\mathbb{R}}\theta m(\theta) = a_0 &amp;&amp; p_1 = \lambda - a_0\\
 &amp; \sum_{\theta\in\mathbb{R}}p_1(\theta)^2 m(\theta) = x_1 \\
-&amp; \sum_{\theta\in\mathbb{R}}p_1(\theta)^2\theta m(\theta) = x_1a &amp;&amp; \to a_1\\
+&amp; \sum_{\theta\in\mathbb{R}}p_1(\theta)^2\theta m(\theta) = x_1a_1 &amp;&amp; \to a_1\\
 &amp; \qquad p_2 = (\lambda - a_1)p_1 - x_1p_0\\
 &amp; \sum_{\theta\in\mathbb{R}}p_2(\theta)^2 m(\theta) = x_1x_2 &amp;&amp; \to x_2\\
 &amp; \sum_{\theta\in\mathbb{R}}p_2(\theta)^2\theta m(\theta) = x_1x_2a_2 &amp;&amp; \to a_2\\
@@ -254,7 +254,7 @@ Hence <span class="math inline">\(m\)</span> determines <span class="math inline
 This proves the assertions.</p>
 </div>
 <div class="corollary">
-<p><span id="cor:isomorphic" class="corollary"><strong>Corollary 10.1  </strong></span>With above notation, let
+<p><span id="cor:isomorphic" class="corollary"><strong>Corollary 10.1  </strong></span>With the above notation, let
 <span class="math inline">\(W\)</span>, <span class="math inline">\(W&#39;\)</span> denote thin irreducible <span class="math inline">\(T(x)\)</span>-modules. The following are equivalent.</p>
 <div class="line-block"><span class="math inline">\((i)\)</span> <span class="math inline">\(W\)</span>, <span class="math inline">\(W&#39;\)</span> are isomorphic as <span class="math inline">\(T\)</span>-modules.</div>
 <div class="line-block"><span class="math inline">\((ii)\)</span> <span class="math inline">\(r(W) = r(W&#39;)\)</span> and <span class="math inline">\(m_W = m_{W&#39;}\)</span>.</div>
@@ -268,24 +268,24 @@ Write <span class="math inline">\(r\equiv r(W)\)</span>, <span class="math inlin
 <span class="math display">\[\sigma E^*_iW = E^*_i\sigma W = E^*_iW&#39;.\]</span>
 So, <span class="math inline">\(r = r&#39;\)</span> and <span class="math inline">\(d = d&#39;\)</span>.</p>
 <p>To show <span class="math inline">\(a_i = a_i&#39;\)</span>, pick <span class="math inline">\(w\in E^*_{r+i}W \setminus \{0\}\)</span>. Then,
-<span class="math display">\[E^*_{r+i}AE^*_{r+i}\sigma (W) = \sigma(E^*_{r+i}AE^*_{r+i}w) = \sigma(a_iw) = a_i\sigma(w), \]</span>
+<span class="math display">\[E^*_{r+i}AE^*_{r+i}\sigma (w) = \sigma(E^*_{r+i}AE^*_{r+i}w) = \sigma(a_iw) = a_i\sigma(w), \]</span>
 and <span class="math inline">\(\sigma w\neq 0\)</span>. So,
 <span class="math display">\[\begin{align}
 a_i &amp; = \text{eigenvalue of $E^*_{r+i}AE^*_{r+i}$ on $E^*_{r+i}W$}\\
 &amp; = a_i&#39;.
 \end{align}\]</span>
-It is similar to show <span class="math inline">\(x = x&#39;\)</span>.</p>
+Similarly, <span class="math inline">\(x_i = x_i&#39;\)</span>.</p>
 <div class="hs">
 <p><strong>HS MEMO</strong></p>
 <p>Pick <span class="math inline">\(w\in E^*_{r+i-1}W \setminus \{0\}\)</span>, then
-<span class="math display">\[E^*_{r+i-1}AE^*_{r+i}AE^*_{r+i-1}\sigma(W) = \sigma(E^*_{r+i-1}AE^*_{r+i}AE^*_{r+i-1}w) = x_i\sigma(w).\]</span>
-Hence, <span class="math inline">\(x_i\)</span> is the eigenvalue of <span class="math inline">\(E^*_{r+i-1}AE^*_{r+i}AE^*_{r+i-1}\)</span> on <span class="math inline">\(E^*_{r+i-1}W = x_i&#39;\)</span>.</p>
+<span class="math display">\[E^*_{r+i-1}AE^*_{r+i}AE^*_{r+i-1}\sigma(w) = \sigma(E^*_{r+i-1}AE^*_{r+i}AE^*_{r+i-1}w) = x_i\sigma(w).\]</span>
+Hence, <span class="math inline">\(x_i\)</span> is the eigenvalue of <span class="math inline">\(E^*_{r+i-1}AE^*_{r+i}AE^*_{r+i-1}\)</span> on <span class="math inline">\(E^*_{r+i-1}W\)</span>, and it equals <span class="math inline">\(x_i&#39;\)</span>.</p>
 </div>
 <p><span class="math inline">\((iii)\Rightarrow (i)\)</span></p>
-<p>Pick <span class="math inline">\(0\neq w_0\in E^*_rW\)</span>, <span class="math inline">\(0\neq w_0&#39;\in E^*_rW&#39;\)</span>. Let <span class="math inline">\(p_i\)</span> be in Lemma <a href="lec9.html#lem:thin-module-structure">9.1</a>, and set
+<p>Pick <span class="math inline">\(0\neq w_0\in E^*_rW\)</span>, <span class="math inline">\(0\neq w_0&#39;\in E^*_rW&#39;\)</span>. Let <span class="math inline">\(p_i\)</span>, <span class="math inline">\(p_i&#39;\)</span> be as in Lemma <a href="lec9.html#lem:thin-module-structure">9.1</a>, and set
 <span class="math display">\[\begin{align}
 w_i &amp; = p_i(A)w_0\in E^*_{r+i}W \quad (0\leq i\leq d), \\
-w_i&#39; &amp; = p_i&#39;(A)w_0&#39; \in E^*_{r+i}W \quad (0\leq i\leq d).
+w_i&#39; &amp; = p_i&#39;(A)w_0&#39; \in E^*_{r+i}W&#39; \quad (0\leq i\leq d).
 \end{align}\]</span></p>
 <p>Define a linear transformation,
 <span class="math display">\[\sigma: W \to W&#39; \quad (w_i \mapsto w_i&#39;).\]</span>
@@ -293,19 +293,19 @@ Since <span class="math inline">\(\{w_i\}\)</span> and <span class="math inline"
 <p>We need to show
 <span class="math display">\[a\sigma = \sigma a \quad (\text{for all }\; a\in T).\]</span>
 Take <span class="math inline">\(a = E^*_j\)</span> for some <span class="math inline">\(j\)</span> <span class="math inline">\((0\leq j\leq d(x))\)</span>. Then for all <span class="math inline">\(i\)</span>, we have
-<span class="math display">\[E^*_j \sigma w_i = E^*_jw_i&#39; = \delta_{ij}w_i&#39;,\]</span>
-<span class="math display">\[\sigma E^*_jw_i = \delta_{ij}\sigma(w_i) = \delta_{ij}w_i&#39;.\]</span>
-<span class="math display">\[E^*_j \sigma w_i = \sigma E^*_jw_i?\]</span>
-Take an adjacency matrix <span class="math inline">\(A\)</span> of <span class="math inline">\(a\)</span>. Then,
+<span class="math display">\[E^*_j \sigma w_i = E^*_jw_i&#39; = \delta_{j,r+i}w_i&#39;,\]</span>
+<span class="math display">\[\sigma E^*_jw_i = \delta_{j,r+i}\sigma(w_i) = \delta_{j,r+i}w_i&#39;.\]</span>
+<span class="math display">\[E^*_j \sigma w_i = \sigma E^*_jw_i.\]</span>
+Take <span class="math inline">\(a = A\)</span>, the adjacency matrix. Then,
 <span class="math display">\[A\sigma w_i = Aw_i&#39; = w_{i+1}&#39; + a_i&#39;w_i&#39; + x_i&#39;w_{i-1}&#39; = \sigma(w_{i+1} + a_iw_i + x_iw_{i-1}) = \sigma Aw_i.\]</span></p>
 <p><span class="math inline">\((ii)\Rightarrow (iii)\)</span> Lemma <a href="lec10.html#lem:determined-by-m">10.2</a>.</p>
 <p><span class="math inline">\((iii)\Rightarrow (ii)\)</span>
 Given <span class="math inline">\(d\)</span>, <span class="math inline">\(a_i\)</span>, <span class="math inline">\(x_i\)</span>, we can compute the polynomial sequence
 <span class="math display">\[p_0, p_1, \ldots, p_{d+1}\]</span>
 for <span class="math inline">\(W\)</span>.</p>
-<p>Show <span class="math inline">\(p_0, p_1, \ldots, p_{d+1}\)</span> determines <span class="math inline">\(m = m_W\)</span>. Set
+<p>Show <span class="math inline">\(p_0, p_1, \ldots, p_{d+1}\)</span> determine <span class="math inline">\(m = m_W\)</span>. Set
 <span class="math display">\[\Delta = \{\theta\in \mathbb{R}\mid p_{d+1}(\theta) = 0\}.\]</span></p>
-<p>Observe: <span class="math inline">\(|\Delta| = d+1\)</span>. See ‘An Introcuction to Interlacing’.</p>
+<p>Observe: <span class="math inline">\(|\Delta| = d+1\)</span>. See ‘An Introduction to Interlacing’.</p>
 <p><span class="math inline">\(m(\theta) = 0\)</span> if <span class="math inline">\(\theta\not\in\Delta\quad (\theta\in \mathbb{R})\)</span>. So it suffices to find <span class="math inline">\(m(\theta)\)</span>, <span class="math inline">\(\theta\in \Delta\)</span>.</p>
 <p>By Lemma <a href="lec10.html#lem:orthogonality">10.1</a> <span class="math inline">\((i)\)</span>,
 <span class="math display">\[
@@ -316,8 +316,8 @@ for <span class="math inline">\(W\)</span>.</p>
 \sum_{\theta\in\Delta} m(\theta)p_d(\theta) &amp; = 0.
 \end{cases}
 \]</span>
-<span class="math inline">\(d+1\)</span> linear equation with <span class="math inline">\(d+1\)</span> unknowns <span class="math inline">\(m(\theta)\)</span> (<span class="math inline">\(\theta\in \Delta\)</span>).</p>
-<p>But the coefficient matrix is essentially Vander Monde (since <span class="math inline">\(\deg p_i = i\)</span>).
+This is a system of <span class="math inline">\(d+1\)</span> linear equations in <span class="math inline">\(d+1\)</span> unknowns <span class="math inline">\(m(\theta)\)</span> (<span class="math inline">\(\theta\in \Delta\)</span>).</p>
+<p>But the coefficient matrix is essentially Vandermonde (since <span class="math inline">\(\deg p_i = i\)</span>).
 Hence the system is nonsingular and there are unique values for <span class="math inline">\(m(\theta)\)</span> <span class="math inline">\((\theta\in \Delta)\)</span>.</p>
 </div>
 <div class="hs">
@@ -344,10 +344,10 @@ a_0 &amp; 1 &amp; \cdots &amp; 0 &amp; 0 \\
 x_1 &amp; a_1  &amp; \cdots &amp; 0 &amp; 0 \\
 \vdots &amp; \ddots  &amp; \ddots &amp; \ddots &amp; \vdots \\
 0 &amp; 0 &amp; \cdots &amp; a_{d-1}  &amp; 1\\
-0 &amp; 0 &amp; \cdots &amp; x_d &amp; \theta a_d
+0 &amp; 0 &amp; \cdots &amp; x_d &amp; a_d
 \end{pmatrix}
 \]</span>
-with multiplicity <span class="math inline">\(\dim (\mathrm{Ker}(\theta I - L) = 1)\)</span>.</p>
+with multiplicity <span class="math inline">\(\dim \mathrm{Ker}(\theta I - L) = 1\)</span>.</p>
 </div>
 
 </div>
@@ -371,42 +371,42 @@ with multiplicity <span class="math inline">\(\dim (\mathrm{Ker}(\theta I - L) =
 <script>
 gitbook.require(["gitbook"], function(gitbook) {
 gitbook.start({
-"sharing": {
-"github": false,
-"facebook": true,
-"twitter": true,
-"linkedin": false,
-"weibo": false,
-"instapaper": false,
-"vk": false,
-"whatsapp": false,
-"all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
-},
-"fontsettings": {
-"theme": "white",
-"family": "sans",
-"size": 2
-},
-"edit": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/10-lecture10.Rmd",
-"text": "Edit"
-},
-"history": {
-"link": null,
-"text": null
-},
-"view": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/master/10-lecture10.Rmd",
-"text": null
-},
-"download": ["t-algebra.pdf"],
-"search": {
-"engine": "fuse",
-"options": null
-},
-"toc": {
-"collapse": "subsection"
-}
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/10-lecture10.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/master/10-lecture10.Rmd",
+    "text": null
+  },
+  "download": ["t-algebra.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
 });
 });
 </script>

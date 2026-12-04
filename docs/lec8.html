@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 8 Thin Graphs | Lecture Note on Terwilliger Algebra</title>
   <meta name="description" content="This is a lecture note using the bookdown package. The output format for this example is bookdown::gitbook." />
-  <meta name="generator" content="bookdown 0.34 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 8 Thin Graphs | Lecture Note on Terwilliger Algebra" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="P. Terwilliger, edited by H. Suzuki" />
 
 
-<meta name="date" content="2023-07-07" />
+<meta name="date" content="2026-12-04" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -118,7 +118,7 @@ div.csl-indent {
 <li class="chapter" data-level="13" data-path="lec13.html"><a href="lec13.html"><i class="fa fa-check"></i><b>13</b> Modules of a DRG</a></li>
 <li class="chapter" data-level="14" data-path="lec14.html"><a href="lec14.html"><i class="fa fa-check"></i><b>14</b> Parameters of Thin Modules, I</a></li>
 <li class="chapter" data-level="15" data-path="lec15.html"><a href="lec15.html"><i class="fa fa-check"></i><b>15</b> Parameters of Thin Modules, II</a></li>
-<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modoles of a DRG</a></li>
+<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modules of a DRG</a></li>
 <li class="chapter" data-level="17" data-path="lec17.html"><a href="lec17.html"><i class="fa fa-check"></i><b>17</b> Association Schemes</a></li>
 <li class="chapter" data-level="18" data-path="lec18.html"><a href="lec18.html"><i class="fa fa-check"></i><b>18</b> Polynomial Schemes</a></li>
 <li class="chapter" data-level="19" data-path="lec19.html"><a href="lec19.html"><i class="fa fa-check"></i><b>19</b> Commutative Association Schemes</a></li>
@@ -129,13 +129,13 @@ div.csl-indent {
 <li class="chapter" data-level="24" data-path="lec24.html"><a href="lec24.html"><i class="fa fa-check"></i><b>24</b> Balanced Conditions, I</a></li>
 <li class="chapter" data-level="25" data-path="lec25.html"><a href="lec25.html"><i class="fa fa-check"></i><b>25</b> Balanced Conditions, II</a></li>
 <li class="chapter" data-level="26" data-path="lec26.html"><a href="lec26.html"><i class="fa fa-check"></i><b>26</b> Representation Diagrams</a></li>
-<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>-and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
+<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>- and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
 <li class="chapter" data-level="28" data-path="lec28.html"><a href="lec28.html"><i class="fa fa-check"></i><b>28</b> The First Eigenspace of a <span class="math inline">\(Q\)</span>-DRG</a></li>
 <li class="chapter" data-level="29" data-path="lec29.html"><a href="lec29.html"><i class="fa fa-check"></i><b>29</b> Tridiagonal Pair <span class="math inline">\(A, A^*\)</span></a></li>
 <li class="chapter" data-level="30" data-path="lec30.html"><a href="lec30.html"><i class="fa fa-check"></i><b>30</b> <span class="math inline">\(R, F, L\)</span> Matrices</a></li>
 <li class="chapter" data-level="31" data-path="lec31.html"><a href="lec31.html"><i class="fa fa-check"></i><b>31</b> The “Inverse” of <span class="math inline">\(R\)</span></a></li>
 <li class="chapter" data-level="32" data-path="lec32.html"><a href="lec32.html"><i class="fa fa-check"></i><b>32</b> Irreducible Modules of Endpoint <span class="math inline">\(i\)</span></a></li>
-<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstitutent</a></li>
+<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstituent</a></li>
 <li class="chapter" data-level="34" data-path="lec34.html"><a href="lec34.html"><i class="fa fa-check"></i><b>34</b> Modules of Endpoint One</a></li>
 <li class="chapter" data-level="35" data-path="lec35.html"><a href="lec35.html"><i class="fa fa-check"></i><b>35</b> <span class="math inline">\(\dim E\)</span><sub>1</sub><sup>*</sup><span class="math inline">\(TE\)</span><sub>1</sub><sup>*</sup> <span class="math inline">\(\leq 5\)</span></a></li>
 <li class="chapter" data-level="36" data-path="lec36.html"><a href="lec36.html"><i class="fa fa-check"></i><b>36</b> Dual Endpoint</a></li>
@@ -189,7 +189,7 @@ We may assume that
 <span class="math display">\[\partial(x, y) = \partial(x,z) = i,\]</span>
 otherwise
 <span class="math display">\[a_{yz} = a_{zy} = 0.\]</span>
-By our assumption, there exists <span class="math inline">\(g\in G\)</span> such that
+By our assumption, there exists <span class="math inline">\(g\in \mathrm{Aut}(\Gamma)\)</span> such that
 <span class="math display">\[g(y) = z, \quad g(z) = y, \quad g(x) = x.\]</span>
 Let <span class="math inline">\(\hat{g}\)</span> denote the permutation matrix representing <span class="math inline">\(g\)</span>, i.e.,
 <span class="math display">\[\hat{g}\hat{y} =\widehat{g(y)} \quad \text{for all }\ y\in X, \quad \hat{y} = \begin{pmatrix}0\\\vdots \\ 1 \\\vdots \\0\end{pmatrix}\begin{matrix} \\ \\ \leftarrow y \\ \\ \text{ } \end{matrix}.\]</span>
@@ -212,7 +212,7 @@ This proves Theorem <a href="lec7.html#thm:thin-condition">7.1</a>.</p>
 <p><strong>Open Problem:</strong>
 Find all the graphs that satisfy the condition (G) for every vertex <span class="math inline">\(x\)</span>.</p>
 <p><span class="math inline">\(H(N, 2)\)</span> is one example, because
-<span class="math display">\[\mathrm{Aut}\Gamma_{1\cdots 1} \simeq S_\Omega, \quad x = (1\cdots 1), \quad \Gamma_i(x) = \{\hat{S} \mid |S| = i\}.\]</span></p>
+<span class="math display">\[\mathrm{Aut}(\Gamma)_{1\cdots 1} \simeq S_\Omega, \quad x = (1\cdots 1), \quad \Gamma_i(x) = \{\hat{S} \mid |S| = i\}.\]</span></p>
 <p>Property (G) is clearly related to the distance-transitive property.</p>
 <div class="definition">
 <p><span id="def:unlabeled-div-16" class="definition"><strong>Definition 8.1  </strong></span>Let <span class="math inline">\(\Gamma = (X, E)\)</span> be any graph. <span class="math inline">\(\Gamma\)</span> with <span class="math inline">\(G\subseteq \mathrm{Aut}(\Gamma)\)</span> is said to be distance-transitive (or two-point homogeneous), whenever
@@ -222,20 +222,20 @@ there exists <span class="math inline">\(g\in G\)</span> such that
 (This means <span class="math inline">\(G\)</span> is as close to being doubly transitive as possible.)</p>
 </div>
 <div class="lemma">
-<p><span id="lem:property-g" class="lemma"><strong>Lemma 8.1  </strong></span>Suppose a graph <span class="math inline">\(\Gamma = (X, E)\)</span> satisfies the property for every <span class="math inline">\(x\in X\)</span>. Then,</p>
+<p><span id="lem:property-g" class="lemma"><strong>Lemma 8.1  </strong></span>Suppose a graph <span class="math inline">\(\Gamma = (X, E)\)</span> satisfies the property (G) = (G(<span class="math inline">\(x\)</span>)) for every <span class="math inline">\(x\in X\)</span>. Then,</p>
 <div class="line-block"><span class="math inline">\((i)\)</span> either<br />
 <span class="math inline">\(\quad (ia)\)</span> <span class="math inline">\(\Gamma\)</span> is vertex transitive; or<br />
-<span class="math inline">\(\quad (iia)\)</span> <span class="math inline">\(\Gamma\)</span> is bipartite <span class="math inline">\((X = X^+ \cup X^-)\)</span> with <span class="math inline">\(X^+\)</span>, <span class="math inline">\(X^-\)</span> each an orbit of <span class="math inline">\(\mathrm{Aut}(\Gamma)\)</span>.</div>
+<span class="math inline">\(\quad (ib)\)</span> <span class="math inline">\(\Gamma\)</span> is bipartite <span class="math inline">\((X = X^+ \cup X^-)\)</span> with <span class="math inline">\(X^+\)</span>, <span class="math inline">\(X^-\)</span> each an orbit of <span class="math inline">\(\mathrm{Aut}(\Gamma)\)</span>.</div>
 <div class="line-block"><span class="math inline">\((ii)\)</span> if <span class="math inline">\((ia)\)</span> holds, then <span class="math inline">\(\Gamma\)</span> is distance-transitive.</div>
 </div>
 <div class="proof">
 <p><span id="unlabeled-div-17" class="proof"><em>Proof</em>. </span><span class="math inline">\((i)\)</span>
-Claim. Suppose <span class="math inline">\(y, z\in X\)</span> are conneced by a path of even length. Then <span class="math inline">\(y, z\)</span> are in the same orbit of <span class="math inline">\(\mathrm{Aut}(\Gamma)\)</span>.</p>
+Claim. Suppose <span class="math inline">\(y, z\in X\)</span> are connected by a path of even length. Then <span class="math inline">\(y, z\)</span> are in the same orbit of <span class="math inline">\(\mathrm{Aut}(\Gamma)\)</span>.</p>
 <p><em>Pf of Claim.</em>
-It suffices to assume that the path has lenght <span class="math inline">\(2\)</span>, <span class="math inline">\(y \sim w\sim z\)</span>.</p>
-<p>Now <span class="math inline">\(\partial(y,w) = \partial(w,z) = 1\)</span>. So there exits <span class="math inline">\(g\in \mathrm{Aut}(\Gamma)\)</span> such that
+It suffices to assume that the path has length <span class="math inline">\(2\)</span>, <span class="math inline">\(y \sim w\sim z\)</span>.</p>
+<p>Now <span class="math inline">\(\partial(y,w) = \partial(w,z) = 1\)</span>. So there exists <span class="math inline">\(g\in \mathrm{Aut}(\Gamma)\)</span> such that
 <span class="math display">\[gw = w, \quad gy = z, \quad gz = y.\]</span>
-This proves Claim.</p>
+This proves the claim.</p>
 <p>Fix <span class="math inline">\(x\in X\)</span>. Now suppose that <span class="math inline">\(\Gamma\)</span> is not vertex transitive, and we shall show <span class="math inline">\((ib)\)</span>.</p>
 <p>Observe that <span class="math inline">\(X = X^+ \cup X^-\)</span>, where
 <span class="math display">\[\begin{align}
@@ -245,15 +245,15 @@ X^- &amp; = \{y\in X\mid \text{there exists a path of odd length connecting $x$ 
 Also, <span class="math inline">\(X^+\)</span> is contained in an orbit <span class="math inline">\(O^+\)</span> of <span class="math inline">\(\mathrm{Aut}(\Gamma)\)</span>, and <span class="math inline">\(X^-\)</span> is contained in an orbit <span class="math inline">\(O^-\)</span> of <span class="math inline">\(\mathrm{Aut}(\Gamma)\)</span>.</p>
 <p>Now <span class="math inline">\(O^+\cap O^- = \emptyset\)</span> (else <span class="math inline">\(O^+ = O^- = X\)</span> and vertex transitive).
 So,
-<span class="math inline">\(X = O^+\)</span>, and <span class="math inline">\(X^- = O^-\)</span>.</p>
+<span class="math inline">\(X^+ = O^+\)</span>, and <span class="math inline">\(X^- = O^-\)</span>.</p>
 <p>Also <span class="math inline">\(X^+ \cup X^- = X\)</span> is a bipartition by construction.</p>
 <p><span class="math inline">\((ii)\)</span> Fix <span class="math inline">\(x, y, x&#39;, y&#39;\)</span> with <span class="math inline">\(\partial(x,y) = \partial(x&#39;,y&#39;)\)</span>.</p>
 <p>By vertex transitivity, there exists an element
 <span class="math display">\[g_1\in G \text{ such that } g_1x = x&#39;.\]</span>
 Observe that
 <span class="math display">\[\partial(x&#39;, y&#39;) = \partial(x,y) = \partial(g_1x, g_1y) = \partial(x&#39;, g_1y).\]</span>
-Hence, there exisits an element
-<span class="math display">\[g_2\in G \text{ such that } g_1x&#39; = x&#39;, g_2y&#39; = g_1y, g_2g_1y = y&#39;\]</span>
+Hence, there exists an element
+<span class="math display">\[g_2\in G \text{ such that } g_2x&#39; = x&#39;, g_2y&#39; = g_1y, g_2g_1y = y&#39;\]</span>
 by (G(<span class="math inline">\(x&#39;\)</span>)) property.</p>
 <p>Set <span class="math inline">\(g = g_2g_1\)</span>. Then
 <span class="math display">\[gx = x&#39;, gy = y&#39;\]</span>
@@ -266,15 +266,14 @@ where</p>
 <p><span class="math display">\[\begin{align}
 X &amp; = \{a_1\cdots a_D\mid a_i\in F, 1\leq i\leq D\}\\
 &amp; \quad F: \text{ any set of cardinality $r$}\\
-E &amp; = \{xy\mid y, x\in X, \; \text{$x$ and $y$ differ in exactly one coordiate}\}.
+E &amp; = \{xy\mid y, x\in X, \; \text{$x$ and $y$ differ in exactly one coordinate}\}.
 \end{align}\]</span></p>
 <div class="line-block"><span class="math inline">\(J_q(D, N)\)</span>:</div>
 <p><span class="math display">\[\begin{align}
-X &amp; = \text{the set of all $D$-dimensional subspaces of $N$-dimensional vector space over $GF(q)$.}\\
-&amp; \quad F: \text{ any set of cardinality $r$}\\
+X &amp; = \text{the set of all $D$-dimensional subspaces of an $N$-dimensional vector space over $GF(q)$.}\\
 E &amp; = \{xy\mid y, x\in X, \; \dim (x\cap y) = D-1\}.
 \end{align}\]</span></p>
-<p>The following graph is distance-transitive but does not satisify (G(<span class="math inline">\(x\)</span>)) for any <span class="math inline">\(x\in G\)</span>.</p>
+<p>The following graph is distance-transitive but does not satisfy (G(<span class="math inline">\(x\)</span>)) for any <span class="math inline">\(x\in X\)</span>.</p>
 <div class="line-block"><span class="math inline">\(H_q(D,N)\)</span>:</div>
 <p><span class="math display">\[\begin{align}
 X &amp; = \text{the set of all $D\times N$ matrices with entries in $GF(q)$}.\\
@@ -283,7 +282,7 @@ E &amp; = \{xy\mid y, x\in X, \; \mathrm{rank}(x-y) = 1\}.
 <div class="hs">
 <p><strong>HS MEMO</strong></p>
 <div class="line-block"><span class="math inline">\(H(D,r)\)</span>: <span class="math inline">\(G = S_r \mathrm{wr} S_D\)</span>, <span class="math inline">\(G_x = S_{r-1} \mathrm{wr} S_D\)</span>,</div>
-<p>For <span class="math inline">\(x, y\in X\)</span> with <span class="math inline">\(\partial(x, y) = \partial(x,z) = i\)</span>,
+<p>For <span class="math inline">\(y, z\in X\)</span> with <span class="math inline">\(\partial(x, y) = \partial(x,z) = i\)</span>,
 <span class="math display">\[\begin{align}
 Y = \{j\in \Omega \mid x_j\neq y_j\} &amp; \leftrightarrow Z = \{j\in \Omega \mid x_j\neq z_j\}\\
 (y_{j_1}, \ldots, y_{j_i}) &amp; \leftrightarrow (z_{\ell_1}, \ldots, z_{\ell_i})
@@ -327,42 +326,42 @@ M &amp; = \text{Bose-Mesner algebra over $K/\mathbb{C}$ generated by the adjacen
 <script>
 gitbook.require(["gitbook"], function(gitbook) {
 gitbook.start({
-"sharing": {
-"github": false,
-"facebook": true,
-"twitter": true,
-"linkedin": false,
-"weibo": false,
-"instapaper": false,
-"vk": false,
-"whatsapp": false,
-"all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
-},
-"fontsettings": {
-"theme": "white",
-"family": "sans",
-"size": 2
-},
-"edit": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/08-lecture8.Rmd",
-"text": "Edit"
-},
-"history": {
-"link": null,
-"text": null
-},
-"view": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/master/08-lecture8.Rmd",
-"text": null
-},
-"download": ["t-algebra.pdf"],
-"search": {
-"engine": "fuse",
-"options": null
-},
-"toc": {
-"collapse": "subsection"
-}
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/08-lecture8.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/master/08-lecture8.Rmd",
+    "text": null
+  },
+  "download": ["t-algebra.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
 });
 });
 </script>

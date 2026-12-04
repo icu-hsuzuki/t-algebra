@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 32 Irreducible Modules of Endpoint \(i\) | Lecture Note on Terwilliger Algebra</title>
   <meta name="description" content="This is a lecture note using the bookdown package. The output format for this example is bookdown::gitbook." />
-  <meta name="generator" content="bookdown 0.34 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 32 Irreducible Modules of Endpoint \(i\) | Lecture Note on Terwilliger Algebra" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="P. Terwilliger, edited by H. Suzuki" />
 
 
-<meta name="date" content="2023-07-07" />
+<meta name="date" content="2026-12-04" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -118,7 +118,7 @@ div.csl-indent {
 <li class="chapter" data-level="13" data-path="lec13.html"><a href="lec13.html"><i class="fa fa-check"></i><b>13</b> Modules of a DRG</a></li>
 <li class="chapter" data-level="14" data-path="lec14.html"><a href="lec14.html"><i class="fa fa-check"></i><b>14</b> Parameters of Thin Modules, I</a></li>
 <li class="chapter" data-level="15" data-path="lec15.html"><a href="lec15.html"><i class="fa fa-check"></i><b>15</b> Parameters of Thin Modules, II</a></li>
-<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modoles of a DRG</a></li>
+<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modules of a DRG</a></li>
 <li class="chapter" data-level="17" data-path="lec17.html"><a href="lec17.html"><i class="fa fa-check"></i><b>17</b> Association Schemes</a></li>
 <li class="chapter" data-level="18" data-path="lec18.html"><a href="lec18.html"><i class="fa fa-check"></i><b>18</b> Polynomial Schemes</a></li>
 <li class="chapter" data-level="19" data-path="lec19.html"><a href="lec19.html"><i class="fa fa-check"></i><b>19</b> Commutative Association Schemes</a></li>
@@ -129,13 +129,13 @@ div.csl-indent {
 <li class="chapter" data-level="24" data-path="lec24.html"><a href="lec24.html"><i class="fa fa-check"></i><b>24</b> Balanced Conditions, I</a></li>
 <li class="chapter" data-level="25" data-path="lec25.html"><a href="lec25.html"><i class="fa fa-check"></i><b>25</b> Balanced Conditions, II</a></li>
 <li class="chapter" data-level="26" data-path="lec26.html"><a href="lec26.html"><i class="fa fa-check"></i><b>26</b> Representation Diagrams</a></li>
-<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>-and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
+<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>- and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
 <li class="chapter" data-level="28" data-path="lec28.html"><a href="lec28.html"><i class="fa fa-check"></i><b>28</b> The First Eigenspace of a <span class="math inline">\(Q\)</span>-DRG</a></li>
 <li class="chapter" data-level="29" data-path="lec29.html"><a href="lec29.html"><i class="fa fa-check"></i><b>29</b> Tridiagonal Pair <span class="math inline">\(A, A^*\)</span></a></li>
 <li class="chapter" data-level="30" data-path="lec30.html"><a href="lec30.html"><i class="fa fa-check"></i><b>30</b> <span class="math inline">\(R, F, L\)</span> Matrices</a></li>
 <li class="chapter" data-level="31" data-path="lec31.html"><a href="lec31.html"><i class="fa fa-check"></i><b>31</b> The “Inverse” of <span class="math inline">\(R\)</span></a></li>
 <li class="chapter" data-level="32" data-path="lec32.html"><a href="lec32.html"><i class="fa fa-check"></i><b>32</b> Irreducible Modules of Endpoint <span class="math inline">\(i\)</span></a></li>
-<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstitutent</a></li>
+<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstituent</a></li>
 <li class="chapter" data-level="34" data-path="lec34.html"><a href="lec34.html"><i class="fa fa-check"></i><b>34</b> Modules of Endpoint One</a></li>
 <li class="chapter" data-level="35" data-path="lec35.html"><a href="lec35.html"><i class="fa fa-check"></i><b>35</b> <span class="math inline">\(\dim E\)</span><sub>1</sub><sup>*</sup><span class="math inline">\(TE\)</span><sub>1</sub><sup>*</sup> <span class="math inline">\(\leq 5\)</span></a></li>
 <li class="chapter" data-level="36" data-path="lec36.html"><a href="lec36.html"><i class="fa fa-check"></i><b>36</b> Dual Endpoint</a></li>
@@ -180,10 +180,10 @@ div.csl-indent {
 <p><span class="math display">\[R^{-1}R v = \begin{cases} v &amp; \text{if } i&lt;d,\\
 0 &amp; \text{if } i = d.
 \end{cases}\]</span></p>
-<div class="line-block"><span class="math inline">\((ii)\)</span> Assume <span class="math inline">\(\Gamma\)</span> is distance regular and thin with respect to <span class="math inline">\(x\)</span>. Pick <span class="math inline">\(t\)</span> <span class="math inline">\((0\leq i &lt; D/2)\)</span>, and pick <span class="math inline">\(v\in E^*_tV\)</span>. Then</div>
+<div class="line-block"><span class="math inline">\((ii)\)</span> Assume <span class="math inline">\(\Gamma\)</span> is distance-regular and thin with respect to <span class="math inline">\(x\)</span>. Pick <span class="math inline">\(t\)</span> <span class="math inline">\((0\leq t &lt; D/2)\)</span>, and pick <span class="math inline">\(v\in E^*_tV\)</span>. Then</div>
 <p><span class="math display">\[R^{-1}R^iv = R^{i-1}v\quad (1\leq i\leq D-2t).\]</span>
 In particular, <span class="math inline">\(R^{-1}R v = v\)</span>.</p>
-<div class="line-block"><span class="math inline">\((iii)\)</span> Assume <span class="math inline">\(\Gamma\)</span> is distance regular and thin with respect to <span class="math inline">\(x\)</span>. Then</div>
+<div class="line-block"><span class="math inline">\((iii)\)</span> Assume <span class="math inline">\(\Gamma\)</span> is distance-regular and thin with respect to <span class="math inline">\(x\)</span>. Then</div>
 <p><span class="math display">\[R: E^*_iV \to E^*_{i+1}V \quad (0\leq i&lt; D/2)\]</span>
 is one-to-one.</p>
 </div>
@@ -212,13 +212,13 @@ RLw_i &amp; = Rx_i(W)w_{i-1} = x_i(W)w_i,\\
 LRw_i &amp; = Lw_{i+1} = x_{i+1}(W)w_i,\\
 [L,R]w_i &amp; = (x_{i+1}(W)-x_i(W))w_i, \quad (0\leq i\leq d),\\
 &amp; \qquad x_0(W) = 0, \quad x_{d+1}(W) = 0, \\
-[L,R]|_W &amp; = \sum_{i=0}^d(x_{i+1}-x_i(W))E^*_{r+i}|_W.
+[L,R]|_W &amp; = \sum_{i=0}^d(x_{i+1}(W)-x_i(W))E^*_{r+i}|_W.
 \end{align}\]</span></p>
 </div>
 <div class="line-block"><span class="math inline">\((ii)\)</span> Let</div>
 <p><span class="math display">\[V = \sum W \quad \text{orthogonal direct sum of thin irreducible $T$-modules.}\]</span>
 Then,
-<span class="math display">\[E^*_tV = \sum_{r(W)\leq t}E^*_tW\quad (\text{orthognal direct sum}).\]</span>
+<span class="math display">\[E^*_tV = \sum_{r(W)\leq t}E^*_tW\quad (\text{orthogonal direct sum}).\]</span>
 Without loss of generality, we may assume
 <span class="math display">\[v\in E^*_t W\]</span>
 for some thin irreducible <span class="math inline">\(T\)</span>-module with endpoint at most <span class="math inline">\(t\)</span>.</p>
@@ -243,25 +243,26 @@ by <span class="math inline">\((ii)\)</span> with <span class="math inline">\(t 
 <div class="definition">
 <p><span id="def:vix" class="definition"><strong>Definition 32.1  </strong></span>Let <span class="math inline">\(\Gamma = (X, E)\)</span> denote any graph with the standard module <span class="math inline">\(V\)</span>. Fix a vertex <span class="math inline">\(x\in X\)</span>. Write <span class="math inline">\(E^*_i \equiv E^*_i(x)\)</span>, <span class="math inline">\(T \equiv T(x)\)</span>, <span class="math inline">\(L\equiv L(x)\)</span>.</p>
 <ol style="list-style-type: decimal">
-<li>For every <span class="math inline">\(i\)</span> <span class="math inline">\((0\leq i\leq D)\)</span>, define subspace <span class="math inline">\(V_i := V_i(x) \subseteq V\)</span> by
+<li>For every <span class="math inline">\(i\)</span> <span class="math inline">\((0\leq i\leq D)\)</span>, define the subspace <span class="math inline">\(V_i := V_i(x) \subseteq V\)</span> by
 <span class="math display">\[V_i = \sum W,\]</span>
-where the sum begin over irreducible <span class="math inline">\(T\)</span>-modules <span class="math inline">\(W\)</span> with endpoint <span class="math inline">\(i\)</span>.</li>
+where the sum is over irreducible <span class="math inline">\(T\)</span>-modules <span class="math inline">\(W\)</span> with endpoint <span class="math inline">\(i\)</span>.</li>
 </ol>
 <p>Observe:
 <span class="math display">\[V = V_0 + V_1 + \cdots + V_D \quad (\text{orthogonal direct sum.})\]</span>
-<span class="math inline">\(V_0\)</span> is the trivial <span class="math inline">\(T\)</span>-module.</p>
+<span class="math inline">\(V_0\)</span> is the trivial <span class="math inline">\(T\)</span>-module.
+(This <span class="math inline">\(V_i\)</span> should not be confused with the eigenspace <span class="math inline">\(V_i = E_iV\)</span> of Lecture <a href="lec1.html#lec1">1</a>.)</p>
 <ol start="2" style="list-style-type: decimal">
 <li><span class="math inline">\((E^*_iV)_{new} \equiv E^*_iV_i \quad (0\leq i\leq D).\)</span></li>
 </ol>
 <p>In general,
-<span class="math display">\[(E^*_iV)_{new} \subseteq \mathrm{Ker}L \cap E^*_iV \subseteq \mathrm{Ker}L \cap E^*_iV \subseteq \mathrm{Ker}(LE^*_i).\]</span></p>
+<span class="math display">\[(E^*_iV)_{new} \subseteq \mathrm{Ker}L \cap E^*_iV \subseteq \mathrm{Ker}(LE^*_i).\]</span></p>
 <p>If each irreducible <span class="math inline">\(T\)</span>-module with endpoint strictly less than <span class="math inline">\(i\)</span> is thin,
 <span class="math display">\[(E^*_iV)_{new} = \mathrm{Ker}L \cap E^*_iV \subseteq \mathrm{Ker}(L\cdot E^*_i).\]</span>
 We have the assertion.</p>
 </div>
 <div class="hs">
 <p><strong>HS MEMO</strong></p>
-<p><span class="math display">\[E^*_iV = \sum_{j&lt;i} V_j + V_i.\]</span>
+<p><span class="math display">\[E^*_iV = \sum_{j&lt;i} E^*_iV_j + E^*_iV_i.\]</span>
 For <span class="math inline">\(V_j\)</span> part, take <span class="math inline">\(w_{i-j}\in W\)</span> irreducible with endpoint <span class="math inline">\(j&lt;i\)</span>. Then,
 <span class="math display">\[Lw_{i-j} = x_{i-j}(W)w_{i-j-1}\neq 0,\]</span>
 and
@@ -269,16 +270,16 @@ and
 is one to one.</p>
 </div>
 <div class="lemma">
-<p><span id="lem:action-on-estar1v-new" class="lemma"><strong>Lemma 32.2  </strong></span>Let <span class="math inline">\(\Gamma = (X, E)\)</span> be distance regular of diameter <span class="math inline">\(D\geq 3\)</span>. Fix a vertex <span class="math inline">\(x\in X\)</span>, <span class="math inline">\(R\equiv R(x)\)</span>. <span class="math inline">\(L\equiv L(x)\)</span>, <span class="math inline">\(F \equiv F(x)\)</span>. Pick <span class="math inline">\(v\in (E^*_1V)_{new}\)</span>. Then,</p>
+<p><span id="lem:action-on-estar1v-new" class="lemma"><strong>Lemma 32.2  </strong></span>Let <span class="math inline">\(\Gamma = (X, E)\)</span> be distance-regular of diameter <span class="math inline">\(D\geq 3\)</span>. Fix a vertex <span class="math inline">\(x\in X\)</span>, <span class="math inline">\(R\equiv R(x)\)</span>, <span class="math inline">\(L\equiv L(x)\)</span>, <span class="math inline">\(F \equiv F(x)\)</span>. Pick <span class="math inline">\(v\in (E^*_1V)_{new}\)</span>. Then,</p>
 <div class="line-block"><span class="math inline">\((i)\)</span> <span class="math inline">\(RE^*_iA_{i-1}v = c_iE^*_{i+1}A_iv\quad (1\leq i\leq D)\)</span>.</div>
-<div class="line-block"><span class="math inline">\((ii)\)</span> <span class="math inline">\(FE^*_iA_{i-1}v = RE^*_{i-1}A_iV + (a_{i-1}-c_i+c_{i-1})E^*_iA_{i-1}v + c_{i}E^*_{i}A_{i+1}v\)</span> <span class="math inline">\((1\leq i\leq D)\)</span>.</div>
-<div class="line-block"><span class="math inline">\((iii)\)</span> <span class="math inline">\(LE^*_iA_{i-1}v = FE^*_{i-1}A_iV + (a_{i-1}-c_i+c_{i-1})E^*_{i-1}A_{i}v + b_{i-1}E^*_{i-1}A_{i-2}v\)</span> <span class="math inline">\((2\leq i\leq D)\)</span>.</div>
+<div class="line-block"><span class="math inline">\((ii)\)</span> <span class="math inline">\(FE^*_iA_{i-1}v = RE^*_{i-1}A_iv + (a_{i-1}-c_i+c_{i-1})E^*_iA_{i-1}v - c_{i}E^*_{i}A_{i+1}v\)</span> <span class="math inline">\((1\leq i\leq D)\)</span>.</div>
+<div class="line-block"><span class="math inline">\((iii)\)</span> <span class="math inline">\(LE^*_iA_{i-1}v = FE^*_{i-1}A_iv - (a_{i-1}-c_i+c_{i-1})E^*_{i-1}A_{i}v + b_{i-1}E^*_{i-1}A_{i-2}v\)</span> <span class="math inline">\((2\leq i\leq D)\)</span>.</div>
 <div class="line-block"><span class="math inline">\((iv)\)</span> <span class="math inline">\(LE^*_iA_{i+1}v = b_iE^*_{i-1}A_iv \quad (1\leq i\leq D-1)\)</span>.</div>
 </div>
 <div class="proof">
 <p><span id="unlabeled-div-70" class="proof"><em>Proof</em>. </span></p>
 <div class="line-block"><span class="math inline">\((i)\)</span> Let</div>
-<p><span class="math display">\[v = \sum_{y\in X, \partial(x,y)=1}\alpha_y \hat{y} \quad \text{for some }\{\alpha_g\}\subseteq \mathbb{C}.\]</span>
+<p><span class="math display">\[v = \sum_{y\in X, \partial(x,y)=1}\alpha_y \hat{y} \quad \text{for some }\{\alpha_y\}\subseteq \mathbb{C}.\]</span>
 Then
 <span class="math display">\[Lv = \left(\sum_{y\in X, \partial(x,y)=1}\alpha_y\right)\hat{x} = 0.\]</span>
 So,
@@ -292,12 +293,12 @@ Then
 \tilde{A}_iv &amp; = \sum_{y\in X, \partial(x,y)=1}\alpha_y \tilde{A}_i(\hat{y}-\hat{x})\\
 &amp; = \sum_{y\in X, \partial(x,y)=1}\alpha_y\left(\sum_{z\in X, \partial(y,z)=i, \partial(x,z)=i+1}\hat{z}-\sum_{z&#39;\in X, \partial(y,z&#39;)=i+1, \partial(x,z&#39;)=i}\hat{z}&#39;\right)\\
 &amp; = \sum_{y\in X, \partial(x,y)=1}\alpha_y(E^*_{i+1}A_i\hat{y}- E^*_iA_{i+1}\hat{y})\\
-&amp; = E^*_{i+1}A_iv - E^*_{i+1}A_{i+1}v.
+&amp; = E^*_{i+1}A_iv - E^*_{i}A_{i+1}v.
 \end{align}\]</span></p>
 <p>Recall (Claim 1 in the proof of Theorem <a href="lec16.html#thm:endpoint1">16.1</a>.)
 <span class="math display">\[A\tilde{A}_i = c_{i+1}\tilde{A}_{i+1}+ (a_i-c_{i+1}+c_i)\tilde{A}_i + b_i\tilde{A}_{i-1}\quad (0\leq i\leq D-1).\]</span>
-(This is valid for <span class="math inline">\(i=0\)</span> as <span class="math inline">\(A\tilde{A}_0 = AI = c_1\tilde{A}- \tilde{A}_0 = A\)</span> by setting <span class="math inline">\(\tilde{A}_{i-1} = O\)</span>.)</p>
-<p>Now <span class="math inline">\((i)-(iv)\)</span> are obtained by applying this to <span class="math inline">\(v\)</span> on the right and multiplied by <span class="math inline">\(E^*_j\)</span> <span class="math inline">\((0\leq j\leq D)\)</span> on the left.</p>
+(This is valid for <span class="math inline">\(i=0\)</span> as <span class="math inline">\(A\tilde{A}_0 = AI = c_1\tilde{A}_1- \tilde{A}_0 = A\)</span> by setting <span class="math inline">\(\tilde{A}_{i-1} = O\)</span>.)</p>
+<p>Now <span class="math inline">\((i)-(iv)\)</span> are obtained by applying this to <span class="math inline">\(v\)</span> on the right and multiplying by <span class="math inline">\(E^*_j\)</span> <span class="math inline">\((0\leq j\leq D)\)</span> on the left.</p>
 </div>
 <div class="hs">
 <p><strong>HS MEMO</strong></p>
@@ -320,15 +321,15 @@ LE^*_iA_{i-1}v &amp; = E^*_{i-1}AE^*_{i}A_{i-1}v\\
 &amp; = FE^*_{i-1}A_iv - (a_{i-1}-c_i+c_{i-1})E^*_{i-1}A_i v + b_{i-1}E^*_{i-1}A_{i-2}v.
 \end{align}\]</span>
 (Even if <span class="math inline">\(i=1\)</span>, this is valid by setting <span class="math inline">\(A_{i-2}=O\)</span>.)</p>
-<div class="line-block"><span class="math inline">\((iv)\)</span> For <span class="math inline">\(1\leq i\leq D-1\)</span>, <span class="math inline">\(LE^*_iA_{i+1}v = E^*_{i-1}AE^*_i A_{i+1} = b_iE^*_{i-1}A_iv\)</span>.</div>
+<div class="line-block"><span class="math inline">\((iv)\)</span> For <span class="math inline">\(1\leq i\leq D-1\)</span>, <span class="math inline">\(LE^*_iA_{i+1}v = E^*_{i-1}AE^*_i A_{i+1}v = b_iE^*_{i-1}A_iv\)</span>.</div>
 </div>
 <div class="lemma">
-<p><span id="lem:generator-endpoint1-mod" class="lemma"><strong>Lemma 32.3  </strong></span>Let <span class="math inline">\(\Gamma = (X, E)\)</span> be distance regular of diameter <span class="math inline">\(D\geq 3\)</span>. Fix a vertex <span class="math inline">\(x\in X\)</span>, <span class="math inline">\(T\equiv T(x)\)</span>, <span class="math inline">\(E^*_i\equiv E^*_i(x)\)</span>, <span class="math inline">\(R = R(x)\)</span>, <span class="math inline">\(F = F(x)\)</span>, <span class="math inline">\(L = L(x)\)</span>.</p>
+<p><span id="lem:generator-endpoint1-mod" class="lemma"><strong>Lemma 32.3  </strong></span>Let <span class="math inline">\(\Gamma = (X, E)\)</span> be distance-regular of diameter <span class="math inline">\(D\geq 3\)</span>. Fix a vertex <span class="math inline">\(x\in X\)</span>, <span class="math inline">\(T\equiv T(x)\)</span>, <span class="math inline">\(E^*_i\equiv E^*_i(x)\)</span>, <span class="math inline">\(R = R(x)\)</span>, <span class="math inline">\(F = F(x)\)</span>, <span class="math inline">\(L = L(x)\)</span>.</p>
 <p>For every <span class="math inline">\(v\in (E^*_1V)_{new}\)</span>, the following are equivalent.</p>
 <div class="line-block"><span class="math inline">\((i)\)</span> <span class="math inline">\(E^*_iA_{i-1}v\)</span>, <span class="math inline">\(E^*_{i}A_{i+1}v\)</span> are linearly dependent for every <span class="math inline">\(i\)</span> <span class="math inline">\((1\leq i\leq D-1)\)</span>.</div>
 <div class="line-block"><span class="math inline">\((ii)\)</span> There exists a thin irreducible <span class="math inline">\(T\)</span>-module <span class="math inline">\(W\)</span> with endpoint <span class="math inline">\(1\)</span> that contains <span class="math inline">\(v\)</span>.</div>
 <p>If <span class="math inline">\((i)\)</span>, <span class="math inline">\((ii)\)</span> hold then
-<span class="math display">\[W = \mathrm{Span}(E^*_1A_0v, E^*_2A_1v, \ldots, E^*_DA_{i-1}v).\]</span></p>
+<span class="math display">\[W = \mathrm{Span}(E^*_1A_0v, E^*_2A_1v, \ldots, E^*_DA_{D-1}v).\]</span></p>
 </div>
 <div class="proof">
 <p><span id="unlabeled-div-71" class="proof"><em>Proof</em>. </span><span class="math inline">\((ii)\to(i)\)</span>. Clear as
@@ -355,16 +356,16 @@ E^*_{j+1}A_jv = 0 \quad (n\leq j\leq D). \tag{32.1}
 <span class="math display">\[\begin{align}
 FE^*_jA_{j-1}v &amp; \in \mathrm{Span}(RE^*_{j-1}A_jv, E^*_jA_{j-1}v, E^*_jA_{j+1}v)\\
 &amp; \subseteq \mathrm{Span}(RE^*_{j-1}A_{j-2}v, E^*_jA_{j-1}v)\\
-&amp; \mathrm{Span}(E^*_{j-1}A_{j-1}v) \quad (1\leq j\leq n).
+&amp; \subseteq \mathrm{Span}(E^*_{j}A_{j-1}v) \quad (1\leq j\leq n).
 \end{align}\]</span></p>
 <p>By Lemma <a href="lec32.html#lem:action-on-estar1v-new">32.2</a> <span class="math inline">\((iii)\)</span>,
 <span class="math display">\[\begin{align}
-FE^*_jA_{j-1}v &amp; \in \mathrm{Span}(FE^*_{j-1}A_j v, E^*_{j-1}A_{j}v, E^*_{j-1}A_{j-2}v)\\
+LE^*_jA_{j-1}v &amp; \in \mathrm{Span}(FE^*_{j-1}A_j v, E^*_{j-1}A_{j}v, E^*_{j-1}A_{j-2}v)\\
 &amp; \subseteq \mathrm{Span}(FE^*_{j-1}A_{j-2}v, E^*_{j-1}A_{j-2}v)\\
 &amp; \subseteq \mathrm{Span}(E^*_{j-1}A_{j-2}v) \quad (2\leq j\leq n).
 \end{align}\]</span></p>
 <p>Hence,
-<span class="math display">\[W = \mathrm{Span}(E^*_1A_0v, E^*_2A_1v, \ldots, E^*_nA_{n-1}v).\]</span>
+<span class="math display">\[W = \mathrm{Span}(E^*_1A_0v, E^*_2A_1v, \ldots, E^*_nA_{n-1}v)\]</span>
 is <span class="math inline">\(R\)</span>, <span class="math inline">\(F\)</span>, <span class="math inline">\(L\)</span> invariant.</p>
 <p>Therefore <span class="math inline">\(W\)</span> is a thin <span class="math inline">\(T\)</span>-module with endpoint <span class="math inline">\(1\)</span> that contains <span class="math inline">\(v\)</span>.</p>
 </div>
@@ -390,42 +391,42 @@ is <span class="math inline">\(R\)</span>, <span class="math inline">\(F\)</span
 <script>
 gitbook.require(["gitbook"], function(gitbook) {
 gitbook.start({
-"sharing": {
-"github": false,
-"facebook": true,
-"twitter": true,
-"linkedin": false,
-"weibo": false,
-"instapaper": false,
-"vk": false,
-"whatsapp": false,
-"all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
-},
-"fontsettings": {
-"theme": "white",
-"family": "sans",
-"size": 2
-},
-"edit": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/32-lecture32.Rmd",
-"text": "Edit"
-},
-"history": {
-"link": null,
-"text": null
-},
-"view": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/master/32-lecture32.Rmd",
-"text": null
-},
-"download": ["t-algebra.pdf"],
-"search": {
-"engine": "fuse",
-"options": null
-},
-"toc": {
-"collapse": "subsection"
-}
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/32-lecture32.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/master/32-lecture32.Rmd",
+    "text": null
+  },
+  "download": ["t-algebra.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
 });
 });
 </script>

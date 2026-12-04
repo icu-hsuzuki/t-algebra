@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 26 Representation Diagrams | Lecture Note on Terwilliger Algebra</title>
   <meta name="description" content="This is a lecture note using the bookdown package. The output format for this example is bookdown::gitbook." />
-  <meta name="generator" content="bookdown 0.34 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 26 Representation Diagrams | Lecture Note on Terwilliger Algebra" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="P. Terwilliger, edited by H. Suzuki" />
 
 
-<meta name="date" content="2023-07-07" />
+<meta name="date" content="2026-12-04" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -118,7 +118,7 @@ div.csl-indent {
 <li class="chapter" data-level="13" data-path="lec13.html"><a href="lec13.html"><i class="fa fa-check"></i><b>13</b> Modules of a DRG</a></li>
 <li class="chapter" data-level="14" data-path="lec14.html"><a href="lec14.html"><i class="fa fa-check"></i><b>14</b> Parameters of Thin Modules, I</a></li>
 <li class="chapter" data-level="15" data-path="lec15.html"><a href="lec15.html"><i class="fa fa-check"></i><b>15</b> Parameters of Thin Modules, II</a></li>
-<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modoles of a DRG</a></li>
+<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modules of a DRG</a></li>
 <li class="chapter" data-level="17" data-path="lec17.html"><a href="lec17.html"><i class="fa fa-check"></i><b>17</b> Association Schemes</a></li>
 <li class="chapter" data-level="18" data-path="lec18.html"><a href="lec18.html"><i class="fa fa-check"></i><b>18</b> Polynomial Schemes</a></li>
 <li class="chapter" data-level="19" data-path="lec19.html"><a href="lec19.html"><i class="fa fa-check"></i><b>19</b> Commutative Association Schemes</a></li>
@@ -129,13 +129,13 @@ div.csl-indent {
 <li class="chapter" data-level="24" data-path="lec24.html"><a href="lec24.html"><i class="fa fa-check"></i><b>24</b> Balanced Conditions, I</a></li>
 <li class="chapter" data-level="25" data-path="lec25.html"><a href="lec25.html"><i class="fa fa-check"></i><b>25</b> Balanced Conditions, II</a></li>
 <li class="chapter" data-level="26" data-path="lec26.html"><a href="lec26.html"><i class="fa fa-check"></i><b>26</b> Representation Diagrams</a></li>
-<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>-and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
+<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>- and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
 <li class="chapter" data-level="28" data-path="lec28.html"><a href="lec28.html"><i class="fa fa-check"></i><b>28</b> The First Eigenspace of a <span class="math inline">\(Q\)</span>-DRG</a></li>
 <li class="chapter" data-level="29" data-path="lec29.html"><a href="lec29.html"><i class="fa fa-check"></i><b>29</b> Tridiagonal Pair <span class="math inline">\(A, A^*\)</span></a></li>
 <li class="chapter" data-level="30" data-path="lec30.html"><a href="lec30.html"><i class="fa fa-check"></i><b>30</b> <span class="math inline">\(R, F, L\)</span> Matrices</a></li>
 <li class="chapter" data-level="31" data-path="lec31.html"><a href="lec31.html"><i class="fa fa-check"></i><b>31</b> The “Inverse” of <span class="math inline">\(R\)</span></a></li>
 <li class="chapter" data-level="32" data-path="lec32.html"><a href="lec32.html"><i class="fa fa-check"></i><b>32</b> Irreducible Modules of Endpoint <span class="math inline">\(i\)</span></a></li>
-<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstitutent</a></li>
+<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstituent</a></li>
 <li class="chapter" data-level="34" data-path="lec34.html"><a href="lec34.html"><i class="fa fa-check"></i><b>34</b> Modules of Endpoint One</a></li>
 <li class="chapter" data-level="35" data-path="lec35.html"><a href="lec35.html"><i class="fa fa-check"></i><b>35</b> <span class="math inline">\(\dim E\)</span><sub>1</sub><sup>*</sup><span class="math inline">\(TE\)</span><sub>1</sub><sup>*</sup> <span class="math inline">\(\leq 5\)</span></a></li>
 <li class="chapter" data-level="36" data-path="lec36.html"><a href="lec36.html"><i class="fa fa-check"></i><b>36</b> Dual Endpoint</a></li>
@@ -189,9 +189,9 @@ by setting <span class="math inline">\(E = E_1\)</span>.</p>
 <p><em>Proof of Claim 6.</em>
 Suppose the node <span class="math inline">\(j\)</span> is adjacent to <span class="math inline">\(i\)</span> in <span class="math inline">\(D_E\)</span>. By Claim 4,
 <span class="math display">\[\begin{align}
-0 &amp; = E_i(A^3A^* - A^*A^3 - (\beta+1)(A^2A^*A-AA^*A^2) - \gamma(A^2A^*-A^*A) - \delta(AA^*-A^*A))E_j\\
-&amp; = E_iA^*E_j(\theta^3_i-\theta^3_j-(\beta+1)(\theta^2\theta_j - \theta_i\theta_j^2)-\gamma(\theta_i^2-\theta_j^2)-\delta(\theta_i-\theta_j))\\
-&amp; = E_iA^*A_j(\theta_i-\theta_j)p(\theta_i, \theta_j),
+0 &amp; = E_i(A^3A^* - A^*A^3 - (\beta+1)(A^2A^*A-AA^*A^2) - \gamma(A^2A^*-A^*A^2) - \delta(AA^*-A^*A))E_j\\
+&amp; = E_iA^*E_j(\theta^3_i-\theta^3_j-(\beta+1)(\theta_i^2\theta_j - \theta_i\theta_j^2)-\gamma(\theta_i^2-\theta_j^2)-\delta(\theta_i-\theta_j))\\
+&amp; = E_iA^*E_j(\theta_i-\theta_j)p(\theta_i, \theta_j),
 \end{align}\]</span>
 where
 <span class="math display">\[p(s,t) = s^2 - \beta st + t^2 - \gamma(s+t) - \delta.\]</span></p>
@@ -199,7 +199,7 @@ where
 <p><strong>HS MEMO</strong></p>
 <p><span class="math display">\[\begin{align}
 &amp; (\theta_i-\theta_j)(\theta_i^2 - \beta \theta_i\theta_j + \theta_j^2 - \gamma(\theta_i + \theta_j) - \delta)\\
-&amp; = \quad \theta^3_i-\theta^3_j-(\beta+1)(\theta^2\theta_j - \theta_i\theta_j^2)-\gamma(\theta_i^2-\theta_j^2)-\delta(\theta_i-\theta_j)
+&amp; = \quad \theta^3_i-\theta^3_j-(\beta+1)(\theta_i^2\theta_j - \theta_i\theta_j^2)-\gamma(\theta_i^2-\theta_j^2)-\delta(\theta_i-\theta_j)
 \end{align}\]</span></p>
 </div>
 <p>Since <span class="math inline">\(i\)</span> is adjacent to <span class="math inline">\(j\)</span>, <span class="math inline">\(q^1_{ij}\neq 0\)</span> and
@@ -208,7 +208,7 @@ by Lemma <a href="lec20.html#lem:vanishing-condition">20.3</a> <span class="math
 Since <span class="math inline">\(Y\)</span> is <span class="math inline">\(P\)</span>-polynomial,
 <span class="math display">\[\theta_i \neq \theta_j \quad \text{ if }\; i\neq j.\]</span>
 Hence <span class="math inline">\(p(\theta_i,\theta_j) = 0\)</span>. But <span class="math inline">\(p\)</span> is quadratic in <span class="math inline">\(t\)</span>. So <span class="math inline">\(p(\theta_i,t) = 0\)</span> has at most two solutions for <span class="math inline">\(\theta_j\)</span>.</p>
-<p>Now <span class="math inline">\(D_E\)</span> is a pth, and <span class="math inline">\(\Gamma\)</span> is <span class="math inline">\(Q\)</span>-polynomial with respect to <span class="math inline">\(E\)</span>.</p>
+<p>Now <span class="math inline">\(D_E\)</span> is a path, and <span class="math inline">\(Y\)</span> is <span class="math inline">\(Q\)</span>-polynomial with respect to <span class="math inline">\(E\)</span>.</p>
 <p>This proves Theorem <a href="lec24.html#thm:balanced">24.1</a>.</p>
 </div>
 <div class="corollary">
@@ -227,14 +227,14 @@ is independent of <span class="math inline">\(i\)</span> <span class="math inlin
 \end{equation}\]</span>
 and <span class="math inline">\(p^3_{12} = c_3\)</span>.</p>
 <p>Since <span class="math inline">\(p^3_{i,i+3} \neq 0\)</span>, there exists <span class="math inline">\(w\in X\)</span> such that <span class="math inline">\((x,w)\in R_{i+3}\)</span>, <span class="math inline">\((y,w) \in R_i\)</span>.</p>
-<p>Take inner product of <a href="lec26.html#eq:c3">(26.1)</a> with <span class="math inline">\(\rho(w)\)</span>. We have
+<p>Take the inner product of <a href="lec26.html#eq:c3">(26.1)</a> with <span class="math inline">\(\rho(w)\)</span>. We have
 <span class="math display">\[\begin{align}
 P^3_{12}(x,y) &amp; \subseteq P^{i+3}_{1,i+2}(x,w)\cap P^i_{2,i+2}(y,w)\\
-P^3_{21}(x,y) &amp; \subseteq P^{i+3}_{2,i+1}(x,w)\cap P^i_{2,i+1}(y,w).
+P^3_{21}(x,y) &amp; \subseteq P^{i+3}_{2,i+1}(x,w)\cap P^i_{1,i+1}(y,w).
 \end{align}\]</span>
 Hence,
 <span class="math display">\[\left\langle \sum_{z\in X, (x,z)\in R_1, (y,z)\in R_2}\rho(z) - \sum_{z&#39;\in X, (x,z&#39;)\in R_2, (y,z&#39;)\in R_1}\rho(z&#39;), \rho(w)\right\rangle = |X|^{-1}c_3(\theta^*_{i+2}-\theta^*_{i+1}),\]</span>
-<span class="math display">\[\left\langle \frac{c_3(\theta^*_1-\theta^*_2)}{\theta^*_0-\theta^*_3}(\rho(x)-\rho(y)), \rho(w)\right\rangle = \frac{c_3(\theta^*_1-\theta^*_2)}{\theta^*_0-\theta^*_3}|X|^{-1}(\theta^*_{i+3}-\theta^*_{i+1}).\]</span>
+<span class="math display">\[\left\langle \frac{c_3(\theta^*_1-\theta^*_2)}{\theta^*_0-\theta^*_3}(\rho(x)-\rho(y)), \rho(w)\right\rangle = \frac{c_3(\theta^*_1-\theta^*_2)}{\theta^*_0-\theta^*_3}|X|^{-1}(\theta^*_{i+3}-\theta^*_{i}).\]</span>
 We have,
 <span class="math display">\[\sigma = \frac{\theta^*_{i+1}-\theta^*_{i+2}}{\theta^*_i-\theta^*_{i+3}} = \frac{\theta^*_1-\theta^*_2}{\theta^*_0-\theta^*_3}.\]</span></p>
 <div class="hs">
@@ -245,13 +245,13 @@ We have,
 <span class="math display">\[\beta = \frac{1}{\sigma}-1 = \frac{\theta^*_i - \theta^*_{i+1} + \theta^*_{i+2}-\theta^*_{i+3}}{\theta^*_{i+1}-\theta^*_{i+2}} = \frac{\theta^*_0 - \theta^*_{1} + \theta^*_{2}-\theta^*_{3}}{\theta^*_{1}-\theta^*_{2}}.\]</span>
 We have the assertion.</p>
 </div>
-<p>Given the intersection number of a distance-regular graph <span class="math inline">\(\Gamma\)</span>. The following two lemmas give an efficient method to determine if <span class="math inline">\(\Gamma\)</span> is <span class="math inline">\(Q\)</span>-polynomial with respect to some primitive idempotent.</p>
+<p>Given the intersection numbers of a distance-regular graph <span class="math inline">\(\Gamma\)</span>, the following two lemmas give an efficient method to determine if <span class="math inline">\(\Gamma\)</span> is <span class="math inline">\(Q\)</span>-polynomial with respect to some primitive idempotent.</p>
 <div class="lemma">
 <p><span id="lem:dual-eigenvalues" class="lemma"><strong>Lemma 26.1  </strong></span>Let <span class="math inline">\(\Gamma\)</span> be a distance-regular graph of diameter <span class="math inline">\(D\geq 1\)</span>.
 Pick <span class="math inline">\(\theta, \theta^*_0, \theta^*_1, \ldots, \theta^*_D\in \mathbb{R}\)</span> such that <span class="math inline">\(\theta^*_0 \neq 0\)</span>, and set
 <span class="math display">\[E = \frac{1}{|X|}\sum_{i=0}^D\theta^*_iA_i.\]</span></p>
 <div class="line-block"><span class="math inline">\((i)\)</span> The following are equivalent.</div>
-<div class="line-block"><span class="math inline">\(\quad (ia)\)</span> <span class="math inline">\(\theta\)</span> is an eigenvalue of <span class="math inline">\(\Gamma\)</span>, and <span class="math inline">\(E\)</span> is a corresponding primitive idempotent.</div>
+<div class="line-block"><span class="math inline">\(\quad (ia)\)</span> <span class="math inline">\(\theta\)</span> is an eigenvalue of <span class="math inline">\(\Gamma\)</span>, and <span class="math inline">\(E\)</span> is the corresponding primitive idempotent.</div>
 <div class="line-block"><span class="math inline">\(\quad (ib)\)</span></div>
 <p><span class="math display">\[\begin{pmatrix} a_0 &amp; b_0 &amp; 0 &amp; \cdots &amp; \cdots &amp; 0\\
 c_1 &amp; a_1 &amp; b_1 &amp; 0 &amp; \cdots &amp; 0\\
@@ -287,12 +287,12 @@ where <span class="math inline">\(p_0 = 1\)</span>, <span class="math inline">\(
 </div>
 <div class="line-block"><span class="math inline">\((ii)\)</span> We prove by induction on <span class="math inline">\(i\)</span>.</div>
 <p><span class="math inline">\(i = 0\)</span> is trivial.</p>
-<p><span class="math inline">\(i=1\)</span>: Set <span class="math inline">\(j = 0\)</span> above <span class="math inline">\(c_0 = 0, a_0 = 0, b_0 = k\)</span>. We have
+<p><span class="math inline">\(i=1\)</span>: Set <span class="math inline">\(j = 0\)</span> above; since <span class="math inline">\(c_0 = 0, a_0 = 0, b_0 = k\)</span>, we have
 <span class="math display">\[k\theta^*_1 = \theta \theta^*_0.\]</span>
 So
 <span class="math display">\[\frac{\theta^*_1}{\theta^*_0} = \frac{\theta}{k} = \frac{p_1(\theta)}{k}.\]</span></p>
 <p><span class="math inline">\(i\geq 2\)</span>: Set <span class="math inline">\(j=i-1\)</span> above. We have
-<span class="math display">\[c_{i-2}\theta^*_{i-2} + a_{i-1}\theta^*_{i-1} + b_{i-1}\theta^*_i = \theta \theta^*_{i-1}.\]</span>
+<span class="math display">\[c_{i-1}\theta^*_{i-2} + a_{i-1}\theta^*_{i-1} + b_{i-1}\theta^*_i = \theta \theta^*_{i-1}.\]</span>
 So,
 <span class="math display">\[\begin{align}
 \frac{\theta^*_i}{\theta^*_0} &amp; = \frac{\theta\theta^*_{i-1}-a_{i-1}\theta^*_{i-1}-c_{i-1}\theta^*_{i-2}}{b_{i-1}\theta^*_0}\\
@@ -324,42 +324,42 @@ as desired.</p>
 <script>
 gitbook.require(["gitbook"], function(gitbook) {
 gitbook.start({
-"sharing": {
-"github": false,
-"facebook": true,
-"twitter": true,
-"linkedin": false,
-"weibo": false,
-"instapaper": false,
-"vk": false,
-"whatsapp": false,
-"all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
-},
-"fontsettings": {
-"theme": "white",
-"family": "sans",
-"size": 2
-},
-"edit": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/26-lecture26.Rmd",
-"text": "Edit"
-},
-"history": {
-"link": null,
-"text": null
-},
-"view": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/master/26-lecture26.Rmd",
-"text": null
-},
-"download": ["t-algebra.pdf"],
-"search": {
-"engine": "fuse",
-"options": null
-},
-"toc": {
-"collapse": "subsection"
-}
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/26-lecture26.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/master/26-lecture26.Rmd",
+    "text": null
+  },
+  "download": ["t-algebra.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
 });
 });
 </script>
