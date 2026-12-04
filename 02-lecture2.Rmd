@@ -6,7 +6,7 @@ In this lecture, we use the Perron-Frobenius theory of non-negative matrices to 
 Let $K = \mathbb{R}$. For $n\in \mathbb{Z}^{> 0}$, pick a symmetric matrix $C\in \mathrm{Mat}_n(\mathbb{R})$.
 
 :::{.definition #reducible}
-The matrix $C$ is _reducible_\index{reducible} if and only if there is a bipartition $\{1, 2, \ldots, n\} = X^+ \cup X^-$ (disjoint union of nonempty sets) such that $C_{ij} = 0$ for all $i\in X^+$, and for all $j\in X^-$, and for all $i\in X^-$, and for all $j\in X^+$, i.e.,
+The matrix $C$ is _reducible_\index{reducible} if and only if there is a bipartition $\{1, 2, \ldots, n\} = X^+ \cup X^-$ (disjoint union of nonempty sets) such that $C_{ij} = 0$ whenever $i\in X^+$, $j\in X^-$ or $i\in X^-$, $j\in X^+$, i.e.,
 $$ C \sim \begin{pmatrix} \ast & O \\ O & \ast \end{pmatrix}.$$
 :::
 

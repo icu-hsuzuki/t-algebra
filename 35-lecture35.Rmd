@@ -141,7 +141,7 @@ where $\lambda = a_0(W)$.
 
 $W$ is thin if and only if $\Phi_i(\lambda) = 0$ for all $i\in \{2, \ldots, D-1\}$.
 
-Each $\Phi_i$ has degree $4$ in $\lambda$, so $\Phi_i(\lambda) = 0$ has at most $4$ solutions. Since $\lambda$ determines the isomorphism class of $W$ by Lemma \@ref(lem:tv-thin) (iii), there are at most $4$ different thin irreducible modules $W$ of endpoint $1$ up to isomorphism.
+Each $\Phi_i$ has degree at most $4$ in $\lambda$, so $\Phi_i(\lambda) = 0$ has at most $4$ solutions, provided $\Phi_i$ is not identically zero for some $i$. Since $\lambda$ determines the isomorphism class of $W$ by Lemma \@ref(lem:tv-thin) (iii), there are at most $4$ different thin irreducible modules $W$ of endpoint $1$ up to isomorphism.
 :::
 
 **Note.**

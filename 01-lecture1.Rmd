@@ -8,7 +8,7 @@ X &=& \textrm{finite set (of vertices)}\\
 E &=& \textrm{set of (distinct) 2-element subsets of }X \textrm{ (= edges of }\Gamma).
 \end{eqnarray*}
 
-The vertices $x$ and $y\in X$ are adjacent if and only if $xy\in E$.
+Vertices $x, y\in X$ are adjacent if and only if $xy\in E$, where $xy$ denotes the $2$-element subset $\{x, y\}$.
 
 :::{.example #four-vertex-graph}
 Let $\Gamma$ be a graph. $X = \{a, b, c, d\}$, $E = \{ab, ac, bc, bd\}$.
@@ -113,7 +113,7 @@ Let $x, y\in X$ and $\ell \in \mathbb{Z}^{\geq 0}$.
 ::: {.definition #path}
 A _path_\index{path} of length $\ell$ connecting $x, y$ is a sequence 
 $$x = x_0, x_1, \ldots, x_{\ell} = y, \quad x_i\in X \quad (0\leq i\leq \ell)$$
-such that $x_ix_{i+1}\in E$ for all $i$ $(0\leq i \leq \ell-1)$.
+such that $x_ix_{i+1}\in E$ for all $i$ $(0\leq i \leq \ell-1)$. (The vertices $x_0, x_1, \ldots, x_\ell$ need not be distinct.)
 :::
 
 |

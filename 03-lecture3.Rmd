@@ -25,7 +25,7 @@ If $\mathrm{Aut}(\Gamma)$ acts transitively on $X$, $\Gamma$ is called _vertex t
 Let $G$ be any finite group, and $\Delta$ any generating set for $G$ such that $1_G \not\in \Delta$ and $g\in \Delta \to g^{-1}\in \Delta$.
 Then the Cayley graph $\Gamma = \Gamma(G, \Delta)$ is defined on the vertex set $X = G$ with the edge set $E$ defined by the following. \index{Cayley graph}
 
-$$E = \{(h_1,h_2)\mid h_1, h_2\in G, h_1^{-1}h_2\in \Delta\} = \{(h, hg) \mid h\in G, g\in \Delta\}.$$
+$$E = \{\{h_1,h_2\}\mid h_1, h_2\in G, h_1^{-1}h_2\in \Delta\} = \{\{h, hg\} \mid h\in G, g\in \Delta\}.$$
 :::
 
 :::{.example #cyclic6}

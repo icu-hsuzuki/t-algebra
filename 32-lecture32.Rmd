@@ -88,11 +88,12 @@ Let $\Gamma = (X, E)$ denote any graph with the standard module $V$. Fix a verte
 
 1. For every $i$ $(0\leq i\leq D)$, define the subspace $V_i := V_i(x) \subseteq V$ by
 $$V_i = \sum W,$$
-where the sum being over irreducible $T$-modules $W$ with endpoint $i$.
+where the sum is over irreducible $T$-modules $W$ with endpoint $i$.
 
 Observe:
 $$V = V_0 + V_1 + \cdots + V_D \quad (\text{orthogonal direct sum.})$$
 $V_0$ is the trivial $T$-module. 
+(This $V_i$ should not be confused with the eigenspace $V_i = E_iV$ of Lecture \@ref(lec1).)
 
 2. $(E^*_iV)_{new} \equiv E^*_iV_i \quad (0\leq i\leq D).$
 

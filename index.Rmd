@@ -35,7 +35,7 @@ January 13, 1995 -- March 4, 1995.
 
 He had a chance to meet the author for a week after reading through the lecture note. The author clarified almost everything he asked. So even in the part where he put "?", there seems to be no mathematical gap. But sometimes, it requires lengthy calculations. 
 
-In the last part, each result has two numbers because the original lecture note has duplications. He supposes that this lecture note is already two years old, so some statements are improved essentially.
+In the last part, each result has two numbers because the original lecture note has duplications. He supposes that this lecture note is already two years old, so some statements have since been substantially improved.
 
 Hiroshi Suzuki
 

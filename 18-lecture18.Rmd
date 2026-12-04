@@ -41,7 +41,7 @@ p^h_{ij} = 0 & \text{if }\; h > i+j\\
 p^h_{ij} \neq 0 & \text{if }\; h = i+j.
 \end{cases}$$
 
-Fix $i,j$. Without loss of generality, we may assume that $i+j\leq D$ as trivial otherwise.
+Fix $i,j$. Without loss of generality, we may assume that $i+j\leq D$, since otherwise $h\leq D < i+j$ for every $h$ and there is nothing to show.
 $$f_i(A)f_j(A) = A_iA_j = \sum_{\ell = 0}^Dp^{\ell}_{ij}A_\ell = \sum_{\ell=0}^Dp^\ell_{ij}f_\ell(A).$$
 \begin{align}
 i + j & = \deg \mathrm{LHS}\\

@@ -21,7 +21,7 @@ Suppose there exists
 Claim 1. $E^*_{34}A^2E^*_{12}AE^*_{11}v \neq 0$.
 
 _Proof of Claim 1._
-Recall by Lemma \@ref(lem:action-of-r) $(ii)$, $(3 \leq 5-2 \leq D-2t)$, 
+Recall by Lemma \@ref(lem:action-of-r) $(ii)$, applied with base vertex $y$ and $t = 1$ $(3 \leq 5-2 \leq D-2t)$, 
 $$R(y)^3: E^*_1(y)V \to E^*_4(y)V$$
 is one-to-one.
 
