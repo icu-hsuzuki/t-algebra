@@ -149,7 +149,7 @@ coltext=black}
 
 \title{Lecture Note on Terwilliger Algebra}
 \author{P. Terwilliger, edited by H. Suzuki}
-\date{2026-12-04}
+\date{2026-12-10}
 
 \usepackage{amsthm}
 \newtheorem{theorem}{Theorem}[chapter]
@@ -590,9 +590,9 @@ So,
 Let \(x, y\in X\) and \(\ell \in \mathbb{Z}^{\geq 0}\).
 
 \begin{definition}
-\protect\hypertarget{def:path}{}\label{def:path}A \emph{path}\index{path} of length \(\ell\) connecting \(x, y\) is a sequence
+\protect\hypertarget{def:path}{}\label{def:path}A \emph{walk}\index{walk} of length \(\ell\) connecting \(x, y\) is a sequence
 \[x = x_0, x_1, \ldots, x_{\ell} = y, \quad x_i\in X \quad (0\leq i\leq \ell)\]
-such that \(x_ix_{i+1}\in E\) for all \(i\) \((0\leq i \leq \ell-1)\). (The vertices \(x_0, x_1, \ldots, x_\ell\) need not be distinct.)
+such that \(x_ix_{i+1}\in E\) for all \(i\) \((0\leq i \leq \ell-1)\). A walk is a \emph{path}\index{path} if the vertices \(x_0, x_1, \ldots, x_\ell\) are mutually distinct.
 \end{definition}
 
 \begin{definition}
@@ -751,10 +751,10 @@ Note 3. Set \(x \sim y\) if and only if \(C_{xy}>0\). So the graph may have loop
 \[(C^2)_{xy} > 0 \Leftrightarrow \textrm{ there exists } z\in X \textrm{ such that } x\sim z \sim y.\]
 Note that \(C\) is irreducible if and only if \(\Gamma(C)\) is connected. Let
 \begin{align}
-X^+ & = \{y\mid \textrm{there is a path of even length from }x \textrm{ to }y\}\\
-X^- & = \{y\mid \textrm{there is no path of even length from }x \textrm{ to }y\} \neq \emptyset.
+X^+ & = \{y\mid \textrm{there is a walk of even length from }x \textrm{ to }y\}\\
+X^- & = \{y\mid \textrm{there is no walk of even length from }x \textrm{ to }y\} \neq \emptyset.
 \end{align}
-If there is an edge \(y\sim z\) in \(X^+\) and \(w\in X^-\), then there would be a path from \(x\) to \(w\) of even length.
+If there is an edge \(y\sim z\) in \(X^+\) and \(w\in X^-\), then there would be a walk from \(x\) to \(w\) of even length.
 So \(\mathrm{e}(X^+, X^+) = \mathrm{e}(X^-, X^-) = 0.\)
 
 \hfill\break
@@ -2070,10 +2070,10 @@ Suppose a graph \(\Gamma = (X, E)\) satisfies the property (G) = (G(\(x\))) for 
 
 \begin{proof}
 \((i)\)
-Claim. Suppose \(y, z\in X\) are connected by a path of even length. Then \(y, z\) are in the same orbit of \(\mathrm{Aut}(\Gamma)\).
+Claim. Suppose \(y, z\in X\) are connected by a walk of even length. Then \(y, z\) are in the same orbit of \(\mathrm{Aut}(\Gamma)\).
 
 \emph{Pf of Claim.}
-It suffices to assume that the path has length \(2\), \(y \sim w\sim z\).
+It suffices to assume that the walk has length \(2\), \(y \sim w\sim z\).
 
 Now \(\partial(y,w) = \partial(w,z) = 1\). So there exists \(g\in \mathrm{Aut}(\Gamma)\) such that
 \[gw = w, \quad gy = z, \quad gz = y.\]
@@ -2083,8 +2083,8 @@ Fix \(x\in X\). Now suppose that \(\Gamma\) is not vertex transitive, and we sha
 
 Observe that \(X = X^+ \cup X^-\), where
 \begin{align}
-X^+ & = \{y\in X\mid \text{there exists a path of even length connecting $x$ and $y$}\},\\
-X^- & = \{y\in X\mid \text{there exists a path of odd length connecting $x$ and $y$}\}.
+X^+ & = \{y\in X\mid \text{there exists a walk of even length connecting $x$ and $y$}\},\\
+X^- & = \{y\in X\mid \text{there exists a walk of odd length connecting $x$ and $y$}\}.
 \end{align}
 Also, \(X^+\) is contained in an orbit \(O^+\) of \(\mathrm{Aut}(\Gamma)\), and \(X^-\) is contained in an orbit \(O^-\) of \(\mathrm{Aut}(\Gamma)\).
 
@@ -2739,11 +2739,11 @@ Let \(\delta = \sum_{y\in X}\delta_y\hat{y}\) be an eigenvector for the maximal 
 \end{align}
 If the trivial \(T(x)\)-module is thin,
 \[\delta_y = \delta_z \; \text{ for }\; y, z\in X, \; \partial(x,y) = \partial(x,z) = 1.\]
-Hence, \(\delta_y = \delta_z\) if \(y\) and \(z\) in \(X\) are connected by a path of even length.
+Hence, \(\delta_y = \delta_z\) if \(y\) and \(z\) in \(X\) are connected by a walk of even length.
 
 So, \(\Gamma\) is regular or bipartite biregular by Lemma \ref{lem:baiparite-principal}.
 
-In particular, \(\delta_y = \delta_z\) if \(\partial(x,y) = \partial(x,z)\), as there is a path of length \(2\cdot \partial(x,y)\);
+In particular, \(\delta_y = \delta_z\) if \(\partial(x,y) = \partial(x,z)\), as there is a walk of length \(2\cdot \partial(x,y)\);
 \[y\sim \cdots \sim x \sim \cdots \sim z.\]
 Hence,
 \[E^*_i\delta \in \mathrm{Span}\left(\sum_{y\in X, \partial(x,y) = i}\hat{y}\right).\]
