@@ -38,10 +38,10 @@ Note 3. Set $x \sim y$ if and only if $C_{xy}>0$. So the graph may have loops. T
 $$(C^2)_{xy} > 0 \Leftrightarrow \textrm{ there exists } z\in X \textrm{ such that } x\sim z \sim y.$$
 Note that $C$ is irreducible if and only if $\Gamma(C)$ is connected. Let
 \begin{align}
-X^+ & = \{y\mid \textrm{there is a path of even length from }x \textrm{ to }y\}\\
-X^- & = \{y\mid \textrm{there is no path of even length from }x \textrm{ to }y\} \neq \emptyset.
+X^+ & = \{y\mid \textrm{there is a walk of even length from }x \textrm{ to }y\}\\
+X^- & = \{y\mid \textrm{there is no walk of even length from }x \textrm{ to }y\} \neq \emptyset.
 \end{align}
-If there is an edge $y\sim z$ in $X^+$ and $w\in X^-$, then there would be a path from $x$ to $w$ of even length.
+If there is an edge $y\sim z$ in $X^+$ and $w\in X^-$, then there would be a walk from $x$ to $w$ of even length.
 So $\mathrm{e}(X^+, X^+) = \mathrm{e}(X^-, X^-) = 0.$
 :::
 

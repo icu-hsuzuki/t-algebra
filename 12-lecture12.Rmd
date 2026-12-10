@@ -41,11 +41,11 @@ Let $\delta = \sum_{y\in X}\delta_y\hat{y}$ be an eigenvector for the maximal ei
 \end{align}
 If the trivial $T(x)$-module is thin, 
 $$\delta_y = \delta_z \; \text{ for }\; y, z\in X, \; \partial(x,y) = \partial(x,z) = 1.$$
-Hence, $\delta_y = \delta_z$ if $y$ and $z$ in $X$ are connected by a path of even length. 
+Hence, $\delta_y = \delta_z$ if $y$ and $z$ in $X$ are connected by a walk of even length. 
 
 So, $\Gamma$ is regular or bipartite biregular by Lemma \@ref(lem:baiparite-principal).
 
-In particular, $\delta_y = \delta_z$ if $\partial(x,y) = \partial(x,z)$, as there is a path of length $2\cdot \partial(x,y)$;
+In particular, $\delta_y = \delta_z$ if $\partial(x,y) = \partial(x,z)$, as there is a walk of length $2\cdot \partial(x,y)$;
 $$y\sim \cdots \sim x \sim \cdots \sim z.$$
 Hence, 
 $$E^*_i\delta \in \mathrm{Span}\left(\sum_{y\in X, \partial(x,y) = i}\hat{y}\right).$$

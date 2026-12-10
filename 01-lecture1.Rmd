@@ -111,9 +111,9 @@ $$\theta_0 |\alpha_x| = |\theta_0\alpha_x| \leq \sum_{y\in X, xy\in E}|\alpha_y|
 Let $x, y\in X$ and $\ell \in \mathbb{Z}^{\geq 0}$.
 
 ::: {.definition #path}
-A _path_\index{path} of length $\ell$ connecting $x, y$ is a sequence 
+A _walk_\index{walk} of length $\ell$ connecting $x, y$ is a sequence 
 $$x = x_0, x_1, \ldots, x_{\ell} = y, \quad x_i\in X \quad (0\leq i\leq \ell)$$
-such that $x_ix_{i+1}\in E$ for all $i$ $(0\leq i \leq \ell-1)$. (The vertices $x_0, x_1, \ldots, x_\ell$ need not be distinct.)
+such that $x_ix_{i+1}\in E$ for all $i$ $(0\leq i \leq \ell-1)$. A walk is a _path_\index{path} if the vertices $x_0, x_1, \ldots, x_\ell$ are mutually distinct.
 :::
 
 |
