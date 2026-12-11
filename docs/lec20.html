@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 20 Vanishing Conditions | Lecture Note on Terwilliger Algebra</title>
   <meta name="description" content="This is a lecture note using the bookdown package. The output format for this example is bookdown::gitbook." />
-  <meta name="generator" content="bookdown 0.34 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 20 Vanishing Conditions | Lecture Note on Terwilliger Algebra" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="P. Terwilliger, edited by H. Suzuki" />
 
 
-<meta name="date" content="2023-07-07" />
+<meta name="date" content="2026-12-10" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -118,7 +118,7 @@ div.csl-indent {
 <li class="chapter" data-level="13" data-path="lec13.html"><a href="lec13.html"><i class="fa fa-check"></i><b>13</b> Modules of a DRG</a></li>
 <li class="chapter" data-level="14" data-path="lec14.html"><a href="lec14.html"><i class="fa fa-check"></i><b>14</b> Parameters of Thin Modules, I</a></li>
 <li class="chapter" data-level="15" data-path="lec15.html"><a href="lec15.html"><i class="fa fa-check"></i><b>15</b> Parameters of Thin Modules, II</a></li>
-<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modoles of a DRG</a></li>
+<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modules of a DRG</a></li>
 <li class="chapter" data-level="17" data-path="lec17.html"><a href="lec17.html"><i class="fa fa-check"></i><b>17</b> Association Schemes</a></li>
 <li class="chapter" data-level="18" data-path="lec18.html"><a href="lec18.html"><i class="fa fa-check"></i><b>18</b> Polynomial Schemes</a></li>
 <li class="chapter" data-level="19" data-path="lec19.html"><a href="lec19.html"><i class="fa fa-check"></i><b>19</b> Commutative Association Schemes</a></li>
@@ -129,13 +129,13 @@ div.csl-indent {
 <li class="chapter" data-level="24" data-path="lec24.html"><a href="lec24.html"><i class="fa fa-check"></i><b>24</b> Balanced Conditions, I</a></li>
 <li class="chapter" data-level="25" data-path="lec25.html"><a href="lec25.html"><i class="fa fa-check"></i><b>25</b> Balanced Conditions, II</a></li>
 <li class="chapter" data-level="26" data-path="lec26.html"><a href="lec26.html"><i class="fa fa-check"></i><b>26</b> Representation Diagrams</a></li>
-<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>-and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
+<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>- and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
 <li class="chapter" data-level="28" data-path="lec28.html"><a href="lec28.html"><i class="fa fa-check"></i><b>28</b> The First Eigenspace of a <span class="math inline">\(Q\)</span>-DRG</a></li>
 <li class="chapter" data-level="29" data-path="lec29.html"><a href="lec29.html"><i class="fa fa-check"></i><b>29</b> Tridiagonal Pair <span class="math inline">\(A, A^*\)</span></a></li>
 <li class="chapter" data-level="30" data-path="lec30.html"><a href="lec30.html"><i class="fa fa-check"></i><b>30</b> <span class="math inline">\(R, F, L\)</span> Matrices</a></li>
 <li class="chapter" data-level="31" data-path="lec31.html"><a href="lec31.html"><i class="fa fa-check"></i><b>31</b> The “Inverse” of <span class="math inline">\(R\)</span></a></li>
 <li class="chapter" data-level="32" data-path="lec32.html"><a href="lec32.html"><i class="fa fa-check"></i><b>32</b> Irreducible Modules of Endpoint <span class="math inline">\(i\)</span></a></li>
-<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstitutent</a></li>
+<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstituent</a></li>
 <li class="chapter" data-level="34" data-path="lec34.html"><a href="lec34.html"><i class="fa fa-check"></i><b>34</b> Modules of Endpoint One</a></li>
 <li class="chapter" data-level="35" data-path="lec35.html"><a href="lec35.html"><i class="fa fa-check"></i><b>35</b> <span class="math inline">\(\dim E\)</span><sub>1</sub><sup>*</sup><span class="math inline">\(TE\)</span><sub>1</sub><sup>*</sup> <span class="math inline">\(\leq 5\)</span></a></li>
 <li class="chapter" data-level="36" data-path="lec36.html"><a href="lec36.html"><i class="fa fa-check"></i><b>36</b> Dual Endpoint</a></li>
@@ -225,19 +225,19 @@ Hence, we have all formulas.</p>
 &amp; = (A_iA_j)^\top  \\
 &amp; = A_j^\top A_i^\top\\
 &amp; = A_{j&#39;}A_{i&#39;} \\
-&amp; = \sum_{h=0}^D p^{h&#39;}_{j&#39;i&#39;}A_h&#39;.
+&amp; = \sum_{h=0}^D p^{h&#39;}_{j&#39;i&#39;}A_{h&#39;}.
 \end{align}\]</span></p>
 <div class="line-block"><span class="math inline">\((ii)\)</span> Count the following number,</div>
 <p><span class="math display">\[\begin{align}
 &amp; |\{xyz\in X^3 \mid (x,y)\in R_h, (x,z)\in R_i, (z,y)\in R_j\}| \\
-&amp; \quad =  |X|k_hp^h_{ij} = |X|k_jp^j_{i&#39;h} = |X|k^i_{hj&#39;}.
+&amp; \quad =  |X|k_hp^h_{ij} = |X|k_jp^j_{i&#39;h} = |X|k_ip^i_{hj&#39;}.
 \end{align}\]</span></p>
 <div class="line-block"><span class="math inline">\((iii)\)</span></div>
 <p><span class="math display">\[\begin{align}
 \frac{1}{|X|}\sum_{h = 0}^D q^h_{ij} E_{\hat{h}} &amp; = \left(\frac{1}{|X|}\sum_{h=0}^D q^h_{ij}E_h\right)^\top \\
 &amp; = (E_i\circ E_j)^\top  \\
 &amp; = E_j^\top \circ E_i^\top\\
-&amp; = E_{\hat{j}}E_{\hat{i}} \\
+&amp; = E_{\hat{j}}\circ E_{\hat{i}} \\
 &amp; = \frac{1}{|X|}\sum_{h=0}^D q^{\hat{h}}_{\hat{j}\hat{i}}E_{\hat{h}}.
 \end{align}\]</span></p>
 <div class="line-block"><span class="math inline">\((iv)\)</span> Let <span class="math inline">\(\tau(B)\)</span> denote the sum of the entries in the matrix <span class="math inline">\(B\)</span>.</div>
@@ -248,15 +248,15 @@ Compute each one.
 <span class="math display">\[\begin{align}
 \tau(E_i\circ E_j \circ E_{\hat{k}}) &amp; = \mathrm{trace}((E_i\circ E_j)E_k) = \mathrm{trace}\left(\left(\frac{1}{|X|}\sum_{h} q^h_{ij}E_h\right)E_k\right)\\
 &amp; = \mathrm{trace}\left(\frac{1}{|X|} q^k_{ij}E_k\right) = \frac{1}{|X|}m_kq^k_{ij},\\
-\tau(E_{\hat{i}}\circ E_k \circ E_{\hat{j}}) &amp; = \mathrm{trace}((E_{\hat{i}}\circ E_k)E_{\hat{j}}) = \mathrm{trace}\left(\left(\frac{1}{|X|}\sum_{h} q^h_{\hat{i}k}E_h\right)E_{\hat{j}}\right)\\
-&amp; = \mathrm{trace}\left(\frac{1}{|X|} q^j_{\hat{i}k}E_k\right) = \frac{1}{|X|}m_jq^j_{\hat{i}k},\\
+\tau(E_{\hat{i}}\circ E_k \circ E_{\hat{j}}) &amp; = \mathrm{trace}((E_{\hat{i}}\circ E_k)E_j) = \mathrm{trace}\left(\left(\frac{1}{|X|}\sum_{h} q^h_{\hat{i}k}E_h\right)E_j\right)\\
+&amp; = \mathrm{trace}\left(\frac{1}{|X|} q^j_{\hat{i}k}E_j\right) = \frac{1}{|X|}m_jq^j_{\hat{i}k},\\
 \tau(E_k\circ E_{\hat{j}}\circ E_{\hat{i}}) &amp; = \mathrm{trace}((E_k\circ E_{\hat{j}})E_i) = \mathrm{trace}\left(\left(\frac{1}{|X|}\sum_{h} q^h_{k\hat{j}}E_h\right)E_i\right)\\
 &amp; = \mathrm{trace}\left(\frac{1}{|X|} q^i_{k\hat{j}}E_i\right) = \frac{1}{|X|}m_iq^i_{k\hat{j}}.
 \end{align}\]</span>
 Hence, we have <span class="math inline">\((iv)\)</span>.</p>
 </div>
 <div class="lemma">
-<p><span id="lem:vanishing-condition" class="lemma"><strong>Lemma 20.3  </strong></span>Let <span class="math inline">\(Y = (X, \{R_i\}_{0\leq i\leq D})\)</span> be a commutative scheme. Fix a vertex <span class="math inline">\(x\in X\)</span>, and set <span class="math inline">\(E^*_i\equiv E^*_i(x)\)</span> and <span class="math inline">\(A^*_i \equiv A^*(x)\)</span>.
+<p><span id="lem:vanishing-condition" class="lemma"><strong>Lemma 20.3  </strong></span>Let <span class="math inline">\(Y = (X, \{R_i\}_{0\leq i\leq D})\)</span> be a commutative scheme. Fix a vertex <span class="math inline">\(x\in X\)</span>, and set <span class="math inline">\(E^*_i\equiv E^*_i(x)\)</span> and <span class="math inline">\(A^*_i \equiv A^*_i(x)\)</span>.
 Then the following hold.</p>
 <div class="line-block"><span class="math inline">\((i)\)</span> <span class="math inline">\(E^*_iA_jE^*_k = O\)</span> if and only if <span class="math inline">\(p^k_{ij} = 0\)</span> for <span class="math inline">\(0\leq i,j,k\leq D\)</span>.</div>
 <div class="line-block"><span class="math inline">\((ii)\)</span> <span class="math inline">\(E_iA^*_jE_k = O\)</span> if and only if <span class="math inline">\(q^k_{ij} = 0\)</span> for <span class="math inline">\(0\leq i,j,k\leq D\)</span>.</div>
@@ -269,19 +269,19 @@ is the <span class="math inline">\((i,h)\)</span> block of <span class="math inl
 <p>Hence this submatrix is zero if and only if there exists no <span class="math inline">\(y,z\in X\)</span> such that <span class="math inline">\((x,y)\in R_i\)</span>, <span class="math inline">\((x,z)\in R_h\)</span> and <span class="math inline">\((y,z)\in R_j\)</span>. This is exactly when <span class="math inline">\(p^h_{ij} = 0\)</span>.</p>
 <div class="line-block"><span class="math inline">\((ii)\)</span> The sum of the squares of norms of entries in <span class="math inline">\(E_iA^*_jE_k\)</span></div>
 <p><span class="math display">\[\begin{align}
-&amp; = \tau((E_iA^*_jE_k)\circ (\overline{E_jA^*_jE_k}))\\
-&amp; = \mathrm{trace}(E_iA^*_jE_k(\overline{E_jA^*_jE_k})^\top)\\
+&amp; = \tau((E_iA^*_jE_k)\circ (\overline{E_iA^*_jE_k}))\\
+&amp; = \mathrm{trace}(E_iA^*_jE_k(\overline{E_iA^*_jE_k})^\top)\\
 &amp; = \mathrm{trace}(E_iA^*_jE_kA^*_{\hat{j}}E_i)\\
 &amp; = \mathrm{trace}(E_iA^*_jE_kA^*_{\hat{j}}) &amp;&amp; \text{as $\mathrm{trace}(XY) = \mathrm{trace}(YX)$}\\
 &amp; = \sum_{y\in X}(E_iA^*_jE_kA^*_{\hat{j}})_{yy}\\
 &amp; = \sum_{y\in X}\left(\sum_{z\in X} (E_i)_{yz}(A^*_j)_{zz}(E_k)_{zy}(A^*_{\hat{j}})_{yy}\right)\\
 &amp; = \sum_{y\in X}\left(\sum_{z\in X} (E_{\hat{i}})_{zy}(|X|(E_j)_{xz})(E_k)_{zy}(|X|(E_j)_{yx})\right)\\
-&amp; = |X|^2(E_j(E_{\hat{i}}\circ E_k))E_j)_{xx}\\
+&amp; = |X|^2(E_j(E_{\hat{i}}\circ E_k)E_j)_{xx}\\
 &amp; = |X|q^j_{\hat{i}k}(E_j)_{xx}\\
 &amp; = q^j_{\hat{i}k}m_j \\
 &amp; = m_kq^k_{ij}.
 \end{align}\]</span>
-Note that since <span class="math inline">\(|X|E_j = q_j(0)A_0 + q_j(1)A_1 + \cdots q_j(D)A_D\)</span>,
+Note that since <span class="math inline">\(|X|E_j = q_j(0)A_0 + q_j(1)A_1 + \cdots + q_j(D)A_D\)</span>,
 <span class="math display">\[(E_j)_{xx} = \frac{1}{|X|}q_j(0) = \frac{m_j}{|X|}.\]</span>
 Thus, we have <span class="math inline">\((ii)\)</span>.</p>
 </div>
@@ -289,7 +289,7 @@ Thus, we have <span class="math inline">\((ii)\)</span>.</p>
 <p><span id="cor:qhij" class="corollary"><strong>Corollary 20.1  (Krein Condition) </strong></span>For any commutative scheme <span class="math inline">\(Y = (X, \{R_i\}_{0\leq i\leq D})\)</span>, <span class="math inline">\(q^h_{ij}\)</span> is a non-negative real number for <span class="math inline">\(0\leq h, i, j\leq D\)</span>.</p>
 </div>
 <div class="proof">
-<p><span id="unlabeled-div-47" class="proof"><em>Proof</em>. </span>Since <span class="math inline">\(q^h_{ij}m_h\)</span> is a non-negative real by the proof of Lemma <a href="lec20.html#lem:vanishing-condition">20.3</a> <span class="math inline">\((ii)\)</span>.</p>
+<p><span id="unlabeled-div-47" class="proof"><em>Proof</em>. </span>Indeed, <span class="math inline">\(q^h_{ij}m_h\)</span> is a non-negative real by the proof of Lemma <a href="lec20.html#lem:vanishing-condition">20.3</a> <span class="math inline">\((ii)\)</span>.</p>
 <p>Note that <span class="math inline">\(m_h\)</span> is a positive integer.</p>
 </div>
 <p>An interpretation of the Krein parameters.</p>
@@ -298,7 +298,7 @@ Thus, we have <span class="math inline">\((ii)\)</span>.</p>
 <span class="math display">\[v = \sum_{x\in X}\alpha_x \hat{x}.\]</span>
 View <span class="math inline">\(v\)</span> as a function
 <span class="math display">\[v: X\longrightarrow \mathbb{C} \quad (x\mapsto \alpha_x).\]</span>
-View <span class="math inline">\(V\)</span> as the set of all functions <span class="math inline">\(V \longrightarrow \mathbb{C}\)</span>. Then the vector space <span class="math inline">\(V\)</span> together with product of functions is a <span class="math inline">\(\mathbb{C}\)</span>-algebra.</p>
+View <span class="math inline">\(V\)</span> as the set of all functions <span class="math inline">\(X \longrightarrow \mathbb{C}\)</span>. Then the vector space <span class="math inline">\(V\)</span> together with product of functions is a <span class="math inline">\(\mathbb{C}\)</span>-algebra.</p>
 <p>For
 <span class="math display">\[v = \sum_{x\in X}\alpha_x \hat{x}, \quad w = \sum_{x\in X}\beta_x \hat{x} \in V,\]</span>
 write
@@ -308,7 +308,7 @@ to represent the product of <span class="math inline">\(v\)</span> and <span cla
 <p><span id="lem:vector-function-product" class="lemma"><strong>Lemma 20.4  </strong></span>With the above notation,</p>
 <div class="line-block"><span class="math inline">\((i)\)</span> <span class="math inline">\(A^*_j(x)v = |X|(E_{\hat{j}}\hat{x}\circ v)\)</span> for all <span class="math inline">\(v\in V\)</span> and for all <span class="math inline">\(x\in X\)</span>.</div>
 <div class="line-block"><span class="math inline">\((ii)\)</span> <span class="math inline">\(E_iV\circ E_jV \subseteq \sum_{h: q^h_{ij}\neq 0} E_hV\)</span> for all <span class="math inline">\(0\leq i, j\leq D\)</span>.</div>
-<div class="line-block"><span class="math inline">\((iii)\)</span> <span class="math inline">\(E_h(E_i\circ E_jV) = E_hV\)</span> if <span class="math inline">\(q^h_{ij}\neq 0\)</span> for all <span class="math inline">\(0\leq h, i, j\leq D\)</span>.</div>
+<div class="line-block"><span class="math inline">\((iii)\)</span> <span class="math inline">\(E_h(E_iV\circ E_jV) = E_hV\)</span> if <span class="math inline">\(q^h_{ij}\neq 0\)</span> for all <span class="math inline">\(0\leq h, i, j\leq D\)</span>.</div>
 </div>
 
 </div>
@@ -332,42 +332,42 @@ to represent the product of <span class="math inline">\(v\)</span> and <span cla
 <script>
 gitbook.require(["gitbook"], function(gitbook) {
 gitbook.start({
-"sharing": {
-"github": false,
-"facebook": true,
-"twitter": true,
-"linkedin": false,
-"weibo": false,
-"instapaper": false,
-"vk": false,
-"whatsapp": false,
-"all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
-},
-"fontsettings": {
-"theme": "white",
-"family": "sans",
-"size": 2
-},
-"edit": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/20-lecture20.Rmd",
-"text": "Edit"
-},
-"history": {
-"link": null,
-"text": null
-},
-"view": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/master/20-lecture20.Rmd",
-"text": null
-},
-"download": ["t-algebra.pdf"],
-"search": {
-"engine": "fuse",
-"options": null
-},
-"toc": {
-"collapse": "subsection"
-}
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/20-lecture20.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/master/20-lecture20.Rmd",
+    "text": null
+  },
+  "download": ["t-algebra.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
 });
 });
 </script>

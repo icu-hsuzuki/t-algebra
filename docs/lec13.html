@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 13 Modules of a DRG | Lecture Note on Terwilliger Algebra</title>
   <meta name="description" content="This is a lecture note using the bookdown package. The output format for this example is bookdown::gitbook." />
-  <meta name="generator" content="bookdown 0.34 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 13 Modules of a DRG | Lecture Note on Terwilliger Algebra" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="P. Terwilliger, edited by H. Suzuki" />
 
 
-<meta name="date" content="2023-07-07" />
+<meta name="date" content="2026-12-10" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -118,7 +118,7 @@ div.csl-indent {
 <li class="chapter" data-level="13" data-path="lec13.html"><a href="lec13.html"><i class="fa fa-check"></i><b>13</b> Modules of a DRG</a></li>
 <li class="chapter" data-level="14" data-path="lec14.html"><a href="lec14.html"><i class="fa fa-check"></i><b>14</b> Parameters of Thin Modules, I</a></li>
 <li class="chapter" data-level="15" data-path="lec15.html"><a href="lec15.html"><i class="fa fa-check"></i><b>15</b> Parameters of Thin Modules, II</a></li>
-<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modoles of a DRG</a></li>
+<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modules of a DRG</a></li>
 <li class="chapter" data-level="17" data-path="lec17.html"><a href="lec17.html"><i class="fa fa-check"></i><b>17</b> Association Schemes</a></li>
 <li class="chapter" data-level="18" data-path="lec18.html"><a href="lec18.html"><i class="fa fa-check"></i><b>18</b> Polynomial Schemes</a></li>
 <li class="chapter" data-level="19" data-path="lec19.html"><a href="lec19.html"><i class="fa fa-check"></i><b>19</b> Commutative Association Schemes</a></li>
@@ -129,13 +129,13 @@ div.csl-indent {
 <li class="chapter" data-level="24" data-path="lec24.html"><a href="lec24.html"><i class="fa fa-check"></i><b>24</b> Balanced Conditions, I</a></li>
 <li class="chapter" data-level="25" data-path="lec25.html"><a href="lec25.html"><i class="fa fa-check"></i><b>25</b> Balanced Conditions, II</a></li>
 <li class="chapter" data-level="26" data-path="lec26.html"><a href="lec26.html"><i class="fa fa-check"></i><b>26</b> Representation Diagrams</a></li>
-<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>-and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
+<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>- and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
 <li class="chapter" data-level="28" data-path="lec28.html"><a href="lec28.html"><i class="fa fa-check"></i><b>28</b> The First Eigenspace of a <span class="math inline">\(Q\)</span>-DRG</a></li>
 <li class="chapter" data-level="29" data-path="lec29.html"><a href="lec29.html"><i class="fa fa-check"></i><b>29</b> Tridiagonal Pair <span class="math inline">\(A, A^*\)</span></a></li>
 <li class="chapter" data-level="30" data-path="lec30.html"><a href="lec30.html"><i class="fa fa-check"></i><b>30</b> <span class="math inline">\(R, F, L\)</span> Matrices</a></li>
 <li class="chapter" data-level="31" data-path="lec31.html"><a href="lec31.html"><i class="fa fa-check"></i><b>31</b> The “Inverse” of <span class="math inline">\(R\)</span></a></li>
 <li class="chapter" data-level="32" data-path="lec32.html"><a href="lec32.html"><i class="fa fa-check"></i><b>32</b> Irreducible Modules of Endpoint <span class="math inline">\(i\)</span></a></li>
-<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstitutent</a></li>
+<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstituent</a></li>
 <li class="chapter" data-level="34" data-path="lec34.html"><a href="lec34.html"><i class="fa fa-check"></i><b>34</b> Modules of Endpoint One</a></li>
 <li class="chapter" data-level="35" data-path="lec35.html"><a href="lec35.html"><i class="fa fa-check"></i><b>35</b> <span class="math inline">\(\dim E\)</span><sub>1</sub><sup>*</sup><span class="math inline">\(TE\)</span><sub>1</sub><sup>*</sup> <span class="math inline">\(\leq 5\)</span></a></li>
 <li class="chapter" data-level="36" data-path="lec36.html"><a href="lec36.html"><i class="fa fa-check"></i><b>36</b> Dual Endpoint</a></li>
@@ -179,8 +179,8 @@ div.csl-indent {
 <p>Assume the trivial <span class="math inline">\(T(x)\)</span>-module <span class="math inline">\(T(x)\delta\)</span> is thin with measure <span class="math inline">\(m_x\)</span>,</p>
 <p>and the trivial <span class="math inline">\(T(y)\)</span>-module <span class="math inline">\(T(y)\delta\)</span> is thin with measure <span class="math inline">\(m_y\)</span>.</p>
 <p>Then,</p>
-<div class="line-block"><span class="math inline">\((ia)\)</span> <span class="math inline">\({\displaystyle \frac{m_x(\theta)}{k_x} = \frac{m_y(\theta)}{k_y} \text{ for all } \theta\in \mathbb{R \smallsetminus \{0\}}}\)</span>.</div>
-<div class="line-block"><span class="math inline">\((ib)\)</span> <span class="math inline">\({\displaystyle \frac{m_x(0) -1}{k_x} = \frac{m_y(0)-1}{k_y} \text{ for all } \theta\in \mathbb{R \smallsetminus \{0\}}}\)</span>.</div>
+<div class="line-block"><span class="math inline">\((ia)\)</span> <span class="math inline">\({\displaystyle \frac{m_x(\theta)}{k_x} = \frac{m_y(\theta)}{k_y} \text{ for all } \theta\in \mathbb{R} \smallsetminus \{0\}}\)</span>.</div>
+<div class="line-block"><span class="math inline">\((ib)\)</span> <span class="math inline">\({\displaystyle \frac{m_x(0) -1}{k_x} = \frac{m_y(0)-1}{k_y}}\)</span>.</div>
 <p><span class="math display">\[(\delta = \sum_{y\in X}\delta_y \hat{y} \quad \text{eigenvector corresponding to the maximal eigenvalue})\]</span></p>
 </div>
 <div class="proof">
@@ -198,9 +198,9 @@ Show
 <span class="math display">\[(\hat{x} - {k_y}^{-1} A\hat{y}) \bot (T(y)\delta).\]</span>
 Recall
 <span class="math display">\[A\hat{y} = \sum_{z\in X, yz\in E}\hat{z}.\]</span>
-<span class="math display">\[\hat{x} - {k_y}^{-1}Ay \in E^*_1(y)V.\]</span>
+<span class="math display">\[\hat{x} - {k_y}^{-1}A\hat{y} \in E^*_1(y)V.\]</span>
 So,
-<span class="math display">\[\hat{x} - \frac{1}{k_y}A\hat{y} \; \bot \; E^*_j(y)T(y)\delta \quad \text{if $j\neq 1$}\; (0\leq j\leq k(y)).\]</span>
+<span class="math display">\[\hat{x} - \frac{1}{k_y}A\hat{y} \; \bot \; E^*_j(y)T(y)\delta \quad \text{if $j\neq 1$}\; (0\leq j\leq d(y)).\]</span>
 And we have,
 <span class="math display">\[\begin{align}
 \left\langle \hat{x} - \frac{1}{k_y}A\hat{y}, A\hat{y}\right\rangle
@@ -208,7 +208,7 @@ And we have,
 &amp; =  1 - 1\\
 &amp; = 0
 \end{align}\]</span>
-This proves Claim.</p>
+This proves the claim.</p>
 <p>Similarly,
 <span class="math display">\[\mathrm{proj}_{T(x)\delta}\hat{y} = {k_x}^{-1}A\hat{x}.\]</span>
 Hence, the polynomials <span class="math inline">\(p, p&#39;\in \mathbb{C}[\lambda]\)</span> from Theorem <a href="lec12.html#thm:two-thin-modules">12.1</a> equal
@@ -219,14 +219,14 @@ respectively.</p>
 If <span class="math inline">\(\theta\neq 0\)</span>, we have <span class="math inline">\((ia)\)</span>.</p>
 <p>Also,
 <span class="math display">\[\begin{align}
-\frac{1-m_x(0)}{k_x} &amp; = \left(\sum_{\theta\in \mathbb{R}\setminus \{0\}}m_x(0)\right)\frac{1}{k_x} &amp;&amp; \text{by $(ia)$}\\
-&amp; = \left(\sum_{\theta\in \mathbb{R}\setminus \{0\}}m_y(0)\right)\frac{1}{k_y}\\
+\frac{1-m_x(0)}{k_x} &amp; = \left(\sum_{\theta\in \mathbb{R}\setminus \{0\}}m_x(\theta)\right)\frac{1}{k_x} &amp;&amp; \text{by $(ia)$}\\
+&amp; = \left(\sum_{\theta\in \mathbb{R}\setminus \{0\}}m_y(\theta)\right)\frac{1}{k_y}\\
 &amp; = \frac{1 - m_y(0)}{k_y}
 \end{align}\]</span>
 Hence, we have <span class="math inline">\((ib)\)</span>.</p>
 </div>
 <div class="theorem">
-<p><span id="thm:distance-regular-x" class="theorem"><strong>Theorem 13.1  </strong></span>Suppose any graph <span class="math inline">\(\Gamma = (X, E)\)</span> is distance-regular with respect to every vertex <span class="math inline">\(x\in X\)</span>.
+<p><span id="thm:distance-regular-x" class="theorem"><strong>Theorem 13.1  </strong></span>Suppose a connected graph <span class="math inline">\(\Gamma = (X, E)\)</span> is distance-regular with respect to every vertex <span class="math inline">\(x\in X\)</span>.
 (So <span class="math inline">\(\Gamma\)</span> is regular or biregular by Lemma <a href="lec12.html#lem:distance-reguarity">12.1</a>.)</p>
 <p>Then,</p>
 <div class="line-block">Case <span class="math inline">\(\Gamma\)</span> is regular: the diameter <span class="math inline">\(d(x)\)</span> and the intersection numbers <span class="math inline">\(a_i(x)\)</span>, <span class="math inline">\(b_i(x)\)</span>, <span class="math inline">\(c_i(x)\)</span> <span class="math inline">\((0\leq i\leq d(x))\)</span> are independent of <span class="math inline">\(x\in X\)</span>.</div>
@@ -262,7 +262,7 @@ x_i(W) &amp; = b_{i-1}(x)c_i(x) \quad (1\leq i\leq d)
 <span class="math display">\[E^*_{i-1}AE^*_iAE^*_{i-1} \text{ on } E^*_{i-1}W,\]</span>
 and
 <span class="math display">\[\begin{align}
-A\sum_{y\in X,\partial(x,y)}\hat{y} &amp; = b_{i-1}(x)\sum_{y\in X, \partial(x,y)=i-1}\hat{y} \\
+A\sum_{y\in X,\partial(x,y)=i}\hat{y} &amp; = b_{i-1}(x)\sum_{y\in X, \partial(x,y)=i-1}\hat{y} \\
 &amp; \quad + a_i(x)\sum_{y\in X, \partial(x,y)=i}\hat{y} \\
 &amp; \quad + c_{i+1}(x)\sum_{y\in X, \partial(x,y)=i+1}\hat{y}
 \end{align}\]</span>
@@ -270,7 +270,7 @@ So <span class="math inline">\(x_i = b_{i-1}(x)c_i(x)\)</span>.</p>
 </div>
 <p>Set <span class="math inline">\(k^+ = k_x\)</span>. Define
 <span class="math display">\[k^- = \frac{{\theta_0}^2}{k^+},\]</span>
-where <span class="math inline">\(\theta_0\)</span> is the maximal eigenvalue. (See Lemma <a href="lec11.html#lem:principal-module">11.1</a>.)</p>
+where <span class="math inline">\(\theta_0\)</span> is the maximal eigenvalue. (See Lemma <a href="lec11.html#lem:baiparite-principal">11.2</a>.)</p>
 <p>(So, <span class="math inline">\(k^+ = k^-\)</span> is the valency, if <span class="math inline">\(\Gamma\)</span> is regular.)</p>
 <p>For every <span class="math inline">\(i \; (0\leq i\leq d)\)</span> and for every <span class="math inline">\(z\in X\)</span> with <span class="math inline">\(\partial(x,z) = i\)</span>,
 <span class="math display">\[\begin{align}
@@ -286,7 +286,7 @@ k^- &amp; \text{ if $i$ is odd.}
 k^+ &amp; = b_0(x)\\
 k^- &amp; = {\theta_0}^2/k^+\\
 c_i(x) &amp; = x_i(W)/b_{i-1}(x) \quad (1\leq i\leq d)\\
-b_i(x) &amp; = \begin{cases} k^+ - a_i(x) - c_i(x) \quad \text{$i$; even,}\\
+b_i(x) &amp; = \begin{cases} k^+ - a_i(x) - c_i(x) \quad \text{$i$: even,}\\
 k^--a_i(x)-c_i(x) \quad \text{$i$: odd}.
 \end{cases}
 \end{align}\]</span>
@@ -301,7 +301,7 @@ This proves the assertions.</p>
 <div class="line-block">Case <span class="math inline">\(\Gamma\)</span>: biregular.</div>
 <div class="line-block"><span class="math inline">\((i)\)</span> <span class="math inline">\(\dim E_iV = |X^+| m^+(\theta_i) + |X^-|m^-(\theta_i)\)</span>.<br />
 <span class="math inline">\((ii)\)</span> <span class="math inline">\(\Gamma\)</span> has exactly <span class="math inline">\(d^++1\)</span> distinct eigenvalues <span class="math inline">\((d^+\geq d^-)\)</span>.<br />
-<span class="math inline">\((iii)\)</span> If <span class="math inline">\(d^+\)</span> is odd, the <span class="math inline">\(\Gamma\)</span> is regular.<br />
+<span class="math inline">\((iii)\)</span> If <span class="math inline">\(d^+\)</span> is odd, then <span class="math inline">\(\Gamma\)</span> is regular.<br />
 <span class="math inline">\((iv)\)</span> <span class="math inline">\(d^+ = d^-\)</span>, or <span class="math inline">\(d^+ = d^-+1\)</span> is even.<br />
 <span class="math inline">\((v)\)</span> <span class="math inline">\(a_i(x) = 0\)</span> for all <span class="math inline">\(i\)</span> and for all <span class="math inline">\(x\)</span>.</div>
 </div>
@@ -336,7 +336,7 @@ m^-(\theta) \neq 0 &amp;\Leftrightarrow m^+(\theta) \neq 0\\
 <p><span class="math inline">\((iv)\)</span> and <span class="math inline">\((v)\)</span> are clear.</p>
 <div class="hs">
 <p><strong>HS MEMO</strong></p>
-<p><span class="math inline">\((iii)\)</span> If <span class="math inline">\(d^+\)</span> is odd, <span class="math inline">\(d^+ = d^-\)</span> and <span class="math inline">\(\Gamma\)</span> has even number of eigenvalues, i.e., <span class="math inline">\(0\)</span> is not an eigenvalue.
+<p><span class="math inline">\((iii)\)</span> If <span class="math inline">\(d^+\)</span> is odd, <span class="math inline">\(d^+ = d^-\)</span> and <span class="math inline">\(\Gamma\)</span> has an even number of eigenvalues, i.e., <span class="math inline">\(0\)</span> is not an eigenvalue.
 So <span class="math inline">\(A\)</span> is nonsingular, and <span class="math inline">\(\Gamma\)</span> is regular.</p>
 </div>
 </div>
@@ -362,42 +362,42 @@ So <span class="math inline">\(A\)</span> is nonsingular, and <span class="math 
 <script>
 gitbook.require(["gitbook"], function(gitbook) {
 gitbook.start({
-"sharing": {
-"github": false,
-"facebook": true,
-"twitter": true,
-"linkedin": false,
-"weibo": false,
-"instapaper": false,
-"vk": false,
-"whatsapp": false,
-"all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
-},
-"fontsettings": {
-"theme": "white",
-"family": "sans",
-"size": 2
-},
-"edit": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/13-lecture13.Rmd",
-"text": "Edit"
-},
-"history": {
-"link": null,
-"text": null
-},
-"view": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/master/13-lecture13.Rmd",
-"text": null
-},
-"download": ["t-algebra.pdf"],
-"search": {
-"engine": "fuse",
-"options": null
-},
-"toc": {
-"collapse": "subsection"
-}
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/13-lecture13.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/master/13-lecture13.Rmd",
+    "text": null
+  },
+  "download": ["t-algebra.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
 });
 });
 </script>

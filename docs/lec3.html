@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 3 Cayley Graphs | Lecture Note on Terwilliger Algebra</title>
   <meta name="description" content="This is a lecture note using the bookdown package. The output format for this example is bookdown::gitbook." />
-  <meta name="generator" content="bookdown 0.34 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 3 Cayley Graphs | Lecture Note on Terwilliger Algebra" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="P. Terwilliger, edited by H. Suzuki" />
 
 
-<meta name="date" content="2023-07-07" />
+<meta name="date" content="2026-12-10" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -118,7 +118,7 @@ div.csl-indent {
 <li class="chapter" data-level="13" data-path="lec13.html"><a href="lec13.html"><i class="fa fa-check"></i><b>13</b> Modules of a DRG</a></li>
 <li class="chapter" data-level="14" data-path="lec14.html"><a href="lec14.html"><i class="fa fa-check"></i><b>14</b> Parameters of Thin Modules, I</a></li>
 <li class="chapter" data-level="15" data-path="lec15.html"><a href="lec15.html"><i class="fa fa-check"></i><b>15</b> Parameters of Thin Modules, II</a></li>
-<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modoles of a DRG</a></li>
+<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modules of a DRG</a></li>
 <li class="chapter" data-level="17" data-path="lec17.html"><a href="lec17.html"><i class="fa fa-check"></i><b>17</b> Association Schemes</a></li>
 <li class="chapter" data-level="18" data-path="lec18.html"><a href="lec18.html"><i class="fa fa-check"></i><b>18</b> Polynomial Schemes</a></li>
 <li class="chapter" data-level="19" data-path="lec19.html"><a href="lec19.html"><i class="fa fa-check"></i><b>19</b> Commutative Association Schemes</a></li>
@@ -129,13 +129,13 @@ div.csl-indent {
 <li class="chapter" data-level="24" data-path="lec24.html"><a href="lec24.html"><i class="fa fa-check"></i><b>24</b> Balanced Conditions, I</a></li>
 <li class="chapter" data-level="25" data-path="lec25.html"><a href="lec25.html"><i class="fa fa-check"></i><b>25</b> Balanced Conditions, II</a></li>
 <li class="chapter" data-level="26" data-path="lec26.html"><a href="lec26.html"><i class="fa fa-check"></i><b>26</b> Representation Diagrams</a></li>
-<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>-and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
+<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>- and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
 <li class="chapter" data-level="28" data-path="lec28.html"><a href="lec28.html"><i class="fa fa-check"></i><b>28</b> The First Eigenspace of a <span class="math inline">\(Q\)</span>-DRG</a></li>
 <li class="chapter" data-level="29" data-path="lec29.html"><a href="lec29.html"><i class="fa fa-check"></i><b>29</b> Tridiagonal Pair <span class="math inline">\(A, A^*\)</span></a></li>
 <li class="chapter" data-level="30" data-path="lec30.html"><a href="lec30.html"><i class="fa fa-check"></i><b>30</b> <span class="math inline">\(R, F, L\)</span> Matrices</a></li>
 <li class="chapter" data-level="31" data-path="lec31.html"><a href="lec31.html"><i class="fa fa-check"></i><b>31</b> The “Inverse” of <span class="math inline">\(R\)</span></a></li>
 <li class="chapter" data-level="32" data-path="lec32.html"><a href="lec32.html"><i class="fa fa-check"></i><b>32</b> Irreducible Modules of Endpoint <span class="math inline">\(i\)</span></a></li>
-<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstitutent</a></li>
+<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstituent</a></li>
 <li class="chapter" data-level="34" data-path="lec34.html"><a href="lec34.html"><i class="fa fa-check"></i><b>34</b> Modules of Endpoint One</a></li>
 <li class="chapter" data-level="35" data-path="lec35.html"><a href="lec35.html"><i class="fa fa-check"></i><b>35</b> <span class="math inline">\(\dim E\)</span><sub>1</sub><sup>*</sup><span class="math inline">\(TE\)</span><sub>1</sub><sup>*</sup> <span class="math inline">\(\leq 5\)</span></a></li>
 <li class="chapter" data-level="36" data-path="lec36.html"><a href="lec36.html"><i class="fa fa-check"></i><b>36</b> Dual Endpoint</a></li>
@@ -184,27 +184,27 @@ div.csl-indent {
 </div>
 <p>We do not distinguish between isomorphic graphs.</p>
 <div class="definition">
-<p><span id="def:auto" class="definition"><strong>Definition 3.2  </strong></span>Suppose <span class="math inline">\(\Gamma = \Gamma&#39;\)</span>. Above isomorphism <span class="math inline">\(\sigma\)</span> is called an <em>automorphism</em> of <span class="math inline">\(\Gamma\)</span>. Then set <span class="math inline">\(\mathrm{Aut}(\Gamma)\)</span> of all automorphisms of <span class="math inline">\(\Gamma\)</span> becomes a finite group under composition.</p>
+<p><span id="def:auto" class="definition"><strong>Definition 3.2  </strong></span>Suppose <span class="math inline">\(\Gamma = \Gamma&#39;\)</span>. The above isomorphism <span class="math inline">\(\sigma\)</span> is called an <em>automorphism</em> of <span class="math inline">\(\Gamma\)</span>. Then the set <span class="math inline">\(\mathrm{Aut}(\Gamma)\)</span> of all automorphisms of <span class="math inline">\(\Gamma\)</span> becomes a finite group under composition.</p>
 </div>
 <div class="definition">
-<p><span id="def:transitive" class="definition"><strong>Definition 3.3  </strong></span>If <span class="math inline">\(\mathrm{Aut}(\Gamma)\)</span> acts transitive on <span class="math inline">\(X\)</span>, <span class="math inline">\(\Gamma\)</span> is called <em>vertex transitive</em>.</p>
+<p><span id="def:transitive" class="definition"><strong>Definition 3.3  </strong></span>If <span class="math inline">\(\mathrm{Aut}(\Gamma)\)</span> acts transitively on <span class="math inline">\(X\)</span>, <span class="math inline">\(\Gamma\)</span> is called <em>vertex transitive</em>.</p>
 </div>
 <div class="definition">
 <p><span id="def:cayley" class="definition"><strong>Definition 3.4  (Cayley Graphs) </strong></span>Let <span class="math inline">\(G\)</span> be any finite group, and <span class="math inline">\(\Delta\)</span> any generating set for <span class="math inline">\(G\)</span> such that <span class="math inline">\(1_G \not\in \Delta\)</span> and <span class="math inline">\(g\in \Delta \to g^{-1}\in \Delta\)</span>.
-Then Cayley graph <span class="math inline">\(\Gamma = \Gamma(G, \Delta)\)</span> is defined on the vetex set <span class="math inline">\(X = G\)</span> with the edge set <span class="math inline">\(E\)</span> define by the following. </p>
-<p><span class="math display">\[E = \{(h_1,h_2)\mid h_1, h_2\in G, h_1^{-1}h_2\in \Delta\} = \{(h, hg) \mid h\in G, g\in \Delta\}.\]</span></p>
+Then the Cayley graph <span class="math inline">\(\Gamma = \Gamma(G, \Delta)\)</span> is defined on the vertex set <span class="math inline">\(X = G\)</span> with the edge set <span class="math inline">\(E\)</span> defined by the following. </p>
+<p><span class="math display">\[E = \{\{h_1,h_2\}\mid h_1, h_2\in G, h_1^{-1}h_2\in \Delta\} = \{\{h, hg\} \mid h\in G, g\in \Delta\}.\]</span></p>
 </div>
 <div class="example">
 <p><span id="exm:cyclic6" class="example"><strong>Example 3.1  </strong></span><span class="math inline">\(G = \langle a \mid a^6 = 1\rangle\)</span>, <span class="math inline">\(\Delta = \{a, a^{-1}\}\)</span>.</p>
-<p><img src="t-algebra_files/figure-html/unnamed-chunk-1-1.png" width="192" style="display: block; margin: auto;" /></p>
+<p><img src="t-algebra_files/figure-html/unnamed-chunk-1-1.png" alt="" width="192" style="display: block; margin: auto;" /></p>
 </div>
 <div class="example">
 <p><span id="exm:k6minus1" class="example"><strong>Example 3.2  </strong></span><span class="math inline">\(G = \langle a \mid a^6 = 1\rangle\)</span>, <span class="math inline">\(\Delta = \{a, a^{-1}, a^2, a^{-2}\}\)</span>.</p>
-<p><img src="t-algebra_files/figure-html/unnamed-chunk-2-1.png" width="192" style="display: block; margin: auto;" /></p>
+<p><img src="t-algebra_files/figure-html/unnamed-chunk-2-1.png" alt="" width="192" style="display: block; margin: auto;" /></p>
 </div>
 <div class="example">
 <p><span id="exm:d6" class="example"><strong>Example 3.3  </strong></span><span class="math inline">\(G = \langle a, b \mid a^6 = 1 = b^2, ab = ba\rangle\)</span>, <span class="math inline">\(\Delta = \{a, a^{-1}, b\}\)</span>.
-<img src="t-algebra_files/figure-html/unnamed-chunk-3-1.png" width="336" style="display: block; margin: auto;" /></p>
+<img src="t-algebra_files/figure-html/unnamed-chunk-3-1.png" alt="" width="336" style="display: block; margin: auto;" /></p>
 </div>
 <div class="hs">
 <p><strong>HS MEMO</strong></p>
@@ -217,9 +217,9 @@ Then Cayley graph <span class="math inline">\(\Gamma = \Gamma(G, \Delta)\)</span
 <p><span class="math display">\[G \to \mathrm{Aut}(\Gamma) \; (g\mapsto \hat{g})\]</span>
 is an injective homomorphism of groups, where
 <span class="math display">\[\hat{g}(x) = gx \quad \textrm{for all }\: g\in G \textrm{ and for all } x\in X (= G).\]</span>
-Also, the image <span class="math inline">\(\hat{G}\)</span> is regular on <span class="math inline">\(X\)</span>. i.e., the image <span class="math inline">\(\hat{G}\)</span> acts transitively on <span class="math inline">\(X\)</span> with trivial vertex stabilizers.</p>
+Also, the image <span class="math inline">\(\hat{G}\)</span> is regular on <span class="math inline">\(X\)</span>, i.e., the image <span class="math inline">\(\hat{G}\)</span> acts transitively on <span class="math inline">\(X\)</span> with trivial vertex stabilizers.</p>
 <div class="line-block"><span class="math inline">\((ii)\)</span> For any graph <span class="math inline">\(\Gamma = (X, E)\)</span>, suppose there exists a subgroup <span class="math inline">\(G \subseteq \mathrm{Aut}(\Gamma)\)</span> that is regular on <span class="math inline">\(X\)</span>. Pick <span class="math inline">\(x\in X\)</span>, and let</div>
-<p><span class="math display">\[\Delta = \{g\in G\mid \langle x, g(x)\in E\}.\]</span>
+<p><span class="math display">\[\Delta = \{g\in G\mid (x, g(x))\in E\}.\]</span>
 Then <span class="math inline">\(1\not\in \Delta\)</span>, <span class="math inline">\(g\in \Delta \to g^{-1}\in \Delta\)</span>, and <span class="math inline">\(\Delta\)</span> generates <span class="math inline">\(G\)</span>. Moreover, <span class="math inline">\(\Gamma \simeq \Gamma(G, \Delta)\)</span>.</p>
 </div>
 <div class="proof">
@@ -236,14 +236,14 @@ Hence, <span class="math inline">\(\hat{g}\in \mathrm{Aut}(\Gamma)\)</span>.</p>
 <p>Observe: <span class="math inline">\(g \mapsto \hat{g}\)</span> is one-to-one:
 <span class="math display">\[\widehat{g_1} = \widehat{g_2} \to g_1 = \widehat{g_1}(1_G) = \widehat{g_2}(1_G) = g_2.\]</span></p>
 <p>Observe: <span class="math inline">\(\hat{G}\)</span> is regular on <span class="math inline">\(X\)</span>: Clear by construction.</p>
-<div class="line-block"><span class="math inline">\((ii)\)</span> <span class="math inline">\(1_G\not\in \Delta\)</span>: Since <span class="math inline">\(\Gamma\)</span> has not loops, <span class="math inline">\((x, 1_Gx) \not\in E\)</span>.</div>
+<div class="line-block"><span class="math inline">\((ii)\)</span> <span class="math inline">\(1_G\not\in \Delta\)</span>: Since <span class="math inline">\(\Gamma\)</span> has no loops, <span class="math inline">\((x, 1_Gx) \not\in E\)</span>.</div>
 <p><span class="math inline">\(g\in \Delta \to g^{-1}\in \Delta\)</span>:
 <span class="math display">\[g\in \Delta \to (x, g(x))\in E \to E \ni (g^{-1}(x), g^{-1}(g(x))) = (g^{-1}(x), x).\]</span></p>
 <p><span class="math inline">\(\Delta\)</span> generates <span class="math inline">\(G\)</span>: Suppose <span class="math inline">\(\langle \Delta \rangle \subsetneq G\)</span>. Let <span class="math inline">\(\hat{X} = \{g(x)\mid g\in \langle \Delta\rangle\} \subsetneq X\)</span>. (<span class="math inline">\(\hat{X} \subsetneq X\)</span> as <span class="math inline">\(G\)</span> acts regularly on <span class="math inline">\(X\)</span>.)</p>
 <p>Since <span class="math inline">\(\Gamma\)</span> is connected, there exists <span class="math inline">\(y\in \hat{X}\)</span> and <span class="math inline">\(z\in X\setminus \hat{X}\)</span> with <span class="math inline">\(yz\in E\)</span>.</p>
-<p>Let <span class="math inline">\(y = g(x)\)</span>, <span class="math inline">\(g\in \langle \Delta\rangle\)</span>, <span class="math inline">\(z\in h(x)\)</span>, <span class="math inline">\(h\in G\setminus \langle \Delta\rangle\)</span>. Then
+<p>Let <span class="math inline">\(y = g(x)\)</span>, <span class="math inline">\(g\in \langle \Delta\rangle\)</span>, <span class="math inline">\(z = h(x)\)</span>, <span class="math inline">\(h\in G\setminus \langle \Delta\rangle\)</span>. Then
 <span class="math display">\[(y,z)=(g(x),h(x))\in E \to (x,g^{-1}h(x))\in E \to g^{-1}h\in \langle \Delta \rangle \to h\in \langle \Delta \rangle. \]</span>
-This is a contradition. Therefore, <span class="math inline">\(\Delta\)</span> generates <span class="math inline">\(G\)</span>.</p>
+This is a contradiction. Therefore, <span class="math inline">\(\Delta\)</span> generates <span class="math inline">\(G\)</span>.</p>
 <p>Let <span class="math inline">\(\Gamma&#39; = (X&#39;, E&#39;)\)</span> denote <span class="math inline">\(\Gamma(G, \Delta)\)</span>. We shall show that
 <span class="math display">\[\theta: X&#39; \to X \; (g\mapsto g(x))\]</span>
 is an isomorphism of graphs.</p>
@@ -256,7 +256,7 @@ is an isomorphism of graphs.</p>
 <span class="math display">\[(h_1,h_2)\in E&#39; \leftrightarrow h_1^{-1}h_2\in \Delta \leftrightarrow (x, h_1^{-1}h_2(x))\in E \leftrightarrow (h_1(x),h_2(x))\in E \leftrightarrow (\theta(h_1), \theta(h_2))\in E.\]</span>
 Therefore <span class="math inline">\(\theta\)</span> is an isomorphism between graphs <span class="math inline">\(\Gamma(G, \Delta)\)</span> and <span class="math inline">\(\Gamma(X, E)\)</span>.</p>
 </div>
-<p>How to compute the eigenvalues of the Cayley graph of and abelian group.</p>
+<p>How to compute the eigenvalues of the Cayley graph of an abelian group.</p>
 <p>Let <span class="math inline">\(G\)</span> be any finite abelian group. Let <span class="math inline">\(\mathbb{C}^*\)</span> be the multiplicative group on <span class="math inline">\(\mathbb{C}\setminus \{0\}\)</span>.</p>
 <div class="definition">
 <p><span id="def:character" class="definition"><strong>Definition 3.5  </strong></span>A (linear) <span class="math inline">\(G\)</span>-character is any group homomorphism <span class="math inline">\(\theta: G \to \mathbb{C}^*\)</span>.</p>
@@ -272,9 +272,9 @@ Therefore <span class="math inline">\(\theta\)</span> is an isomorphism between 
 \theta_2 &amp; 1 &amp; \omega^2 &amp; \omega
 \end{array}, \quad \textrm{with }\; \omega = \frac{-1+\sqrt{-3}}{2}.
 \]</span>
-Here <span class="math inline">\(\omega\)</span> is a primitive cube root of <span class="math inline">\(q\)</span> in <span class="math inline">\(\mathbb{C}^*\)</span>, i.e., <span class="math inline">\(1+\omega + \omega^2 = 0\)</span>.</p>
+Here <span class="math inline">\(\omega\)</span> is a primitive cube root of <span class="math inline">\(1\)</span> in <span class="math inline">\(\mathbb{C}^*\)</span>, i.e., <span class="math inline">\(1+\omega + \omega^2 = 0\)</span>.</p>
 </div>
-<p>For arbitraty group <span class="math inline">\(G\)</span>, let <span class="math inline">\(X(G)\)</span> be the set of all characters of <span class="math inline">\(G\)</span>.</p>
+<p>For an arbitrary group <span class="math inline">\(G\)</span>, let <span class="math inline">\(X(G)\)</span> be the set of all characters of <span class="math inline">\(G\)</span>.</p>
 <p>Observe: For <span class="math inline">\(\theta_1, \theta_2\in X(G)\)</span>, one can define product <span class="math inline">\(\theta_1\theta_2\)</span>:
 <span class="math display">\[\theta_1\theta_2(g) = \theta_1(g)\theta_2(g) \quad \textrm{for all }\; g\in G.\]</span>
 Then <span class="math inline">\(\theta_1\theta_2\in X(G)\)</span>.</p>
@@ -285,17 +285,17 @@ Then <span class="math inline">\(\theta_1\theta_2\in X(G)\)</span>.</p>
 <div class="proof">
 <p><span id="unlabeled-div-7" class="proof"><em>Proof</em>. </span><span class="math inline">\(G\)</span> is a direct sum of cyclic groups;
 <span class="math display">\[G = G_1\oplus G_2 \oplus \cdots \oplus G_m, \quad \textrm{where } \; G_i = \langle a_i\mid a_i^{d_i} = 1\rangle \quad (1\leq i\leq m).\]</span>
-Pick any element <span class="math inline">\(\omega_i\)</span> of order <span class="math inline">\(d_i\)</span> in <span class="math inline">\(\mathbb{C}^*\)</span>, i.e., a primitive <span class="math inline">\(d_i\)</span>-the root of <span class="math inline">\(1\)</span>. Define
+Pick any element <span class="math inline">\(\omega_i\)</span> of order <span class="math inline">\(d_i\)</span> in <span class="math inline">\(\mathbb{C}^*\)</span>, i.e., a primitive <span class="math inline">\(d_i\)</span>-th root of <span class="math inline">\(1\)</span>. Define
 <span class="math display">\[\theta_i: G \to \mathbb{C}^* \quad (a_1^{\varepsilon_1}\cdots a_m^{\varepsilon_m} \mapsto \omega_i^{\varepsilon_i} \quad \textrm{where }\; 0\leq \varepsilon_i &lt; d_i, 1\leq i\leq m).\]</span>
 Then <span class="math inline">\(\theta_i\in X(G)\)</span>. (Exercise)</p>
 <p>Claim: There exists an isomorphism of groups <span class="math inline">\(G \to X(G)\)</span> that sends <span class="math inline">\(a_i\)</span> to <span class="math inline">\(\theta_i\)</span>.</p>
 <p>Observe: <span class="math inline">\(\theta_i^{d_i} = 1\)</span>. For every <span class="math inline">\(g = a_1^{\varepsilon_1}\cdots a_m^{\varepsilon_m} \in G\)</span>,
 <span class="math display">\[\theta_i^{d_i}(g) = (\theta_i(g))^{d_i} = (\omega_i^{\varepsilon_i})^{d_i} = (\omega_i^{d_i})^{\varepsilon_i} = 1.\]</span>
-Observe: If <span class="math inline">\(\theta_1^{\varepsilon_1}\theta_2^{\varepsilon_2}\cdots \theta_m^{\varepsilon_m} = 1\)</span> for some <span class="math inline">\(0\leq \varepsilon_i &lt; d_i, 1\leq i\leq m\)</span>. Then <span class="math inline">\(\varepsilon_1 = \varepsilon_2 = \cdots = \varepsilon_m = 0\)</span>.</p>
-<p><em>Pf.</em> <span class="math inline">\(1 = \theta_1^{\varepsilon_1}\theta_2^{\varepsilon_2}\cdots \theta_m^{\varepsilon_m}(a_i) = \omega_i^{\varepsilon_i}\)</span>, Since <span class="math inline">\(\omega_i\)</span> is a primitive <span class="math inline">\(d_i\)</span>-th root of <span class="math inline">\(1\)</span>, <span class="math inline">\(\varepsilon_i = 0\)</span> for <span class="math inline">\(1\leq i\leq m\)</span>.</p>
+Observe: If <span class="math inline">\(\theta_1^{\varepsilon_1}\theta_2^{\varepsilon_2}\cdots \theta_m^{\varepsilon_m} = 1\)</span> for some <span class="math inline">\(0\leq \varepsilon_i &lt; d_i, 1\leq i\leq m\)</span>, then <span class="math inline">\(\varepsilon_1 = \varepsilon_2 = \cdots = \varepsilon_m = 0\)</span>.</p>
+<p><em>Pf.</em> <span class="math inline">\(1 = \theta_1^{\varepsilon_1}\theta_2^{\varepsilon_2}\cdots \theta_m^{\varepsilon_m}(a_i) = \omega_i^{\varepsilon_i}\)</span>. Since <span class="math inline">\(\omega_i\)</span> is a primitive <span class="math inline">\(d_i\)</span>-th root of <span class="math inline">\(1\)</span>, <span class="math inline">\(\varepsilon_i = 0\)</span> for <span class="math inline">\(1\leq i\leq m\)</span>.</p>
 <p>Observe: <span class="math inline">\(\theta_1, \ldots, \theta_m\)</span> generate <span class="math inline">\(X(G)\)</span>. Pick <span class="math inline">\(\theta\in X(G)\)</span>. Since
 <span class="math inline">\(a_i^{d_i} = 1\)</span>, <span class="math inline">\(1 = \theta(a_i^{d_i}) = \theta(a_i)^{d_i}\)</span>.</p>
-<p>Hence <span class="math inline">\(\theta(a_i) = \omega^{\varepsilon_i}\)</span> for some <span class="math inline">\(\varepsilon_i\)</span> with <span class="math inline">\(0\leq \varepsilon_i &lt; d_i\)</span>.</p>
+<p>Hence <span class="math inline">\(\theta(a_i) = \omega_i^{\varepsilon_i}\)</span> for some <span class="math inline">\(\varepsilon_i\)</span> with <span class="math inline">\(0\leq \varepsilon_i &lt; d_i\)</span>.</p>
 <p>Now <span class="math inline">\(\theta = \theta_1^{\varepsilon_1}\cdots \theta_m^{\varepsilon_m}\)</span>, since these are both equal to <span class="math inline">\(\omega_i^{\varepsilon_i}\)</span> at <span class="math inline">\(a_i\)</span> for <span class="math inline">\(1\leq i \leq m\)</span>.</p>
 <p>Therefore,
 <span class="math display">\[G \to X(G) \quad (a_i \mapsto \theta_i)\]</span>
@@ -324,42 +324,42 @@ is an isomorphism of groups.</p>
 <script>
 gitbook.require(["gitbook"], function(gitbook) {
 gitbook.start({
-"sharing": {
-"github": false,
-"facebook": true,
-"twitter": true,
-"linkedin": false,
-"weibo": false,
-"instapaper": false,
-"vk": false,
-"whatsapp": false,
-"all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
-},
-"fontsettings": {
-"theme": "white",
-"family": "sans",
-"size": 2
-},
-"edit": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/03-lecture3.Rmd",
-"text": "Edit"
-},
-"history": {
-"link": null,
-"text": null
-},
-"view": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/master/03-lecture3.Rmd",
-"text": null
-},
-"download": ["t-algebra.pdf"],
-"search": {
-"engine": "fuse",
-"options": null
-},
-"toc": {
-"collapse": "subsection"
-}
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/03-lecture3.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/master/03-lecture3.Rmd",
+    "text": null
+  },
+  "download": ["t-algebra.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
 });
 });
 </script>

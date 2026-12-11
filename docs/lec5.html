@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Chapter 5 \(T\)-Modules of \(H(D,2)\), I | Lecture Note on Terwilliger Algebra</title>
   <meta name="description" content="This is a lecture note using the bookdown package. The output format for this example is bookdown::gitbook." />
-  <meta name="generator" content="bookdown 0.34 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Chapter 5 \(T\)-Modules of \(H(D,2)\), I | Lecture Note on Terwilliger Algebra" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="P. Terwilliger, edited by H. Suzuki" />
 
 
-<meta name="date" content="2023-07-07" />
+<meta name="date" content="2026-12-10" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -118,7 +118,7 @@ div.csl-indent {
 <li class="chapter" data-level="13" data-path="lec13.html"><a href="lec13.html"><i class="fa fa-check"></i><b>13</b> Modules of a DRG</a></li>
 <li class="chapter" data-level="14" data-path="lec14.html"><a href="lec14.html"><i class="fa fa-check"></i><b>14</b> Parameters of Thin Modules, I</a></li>
 <li class="chapter" data-level="15" data-path="lec15.html"><a href="lec15.html"><i class="fa fa-check"></i><b>15</b> Parameters of Thin Modules, II</a></li>
-<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modoles of a DRG</a></li>
+<li class="chapter" data-level="16" data-path="lec16.html"><a href="lec16.html"><i class="fa fa-check"></i><b>16</b> Thin Modules of a DRG</a></li>
 <li class="chapter" data-level="17" data-path="lec17.html"><a href="lec17.html"><i class="fa fa-check"></i><b>17</b> Association Schemes</a></li>
 <li class="chapter" data-level="18" data-path="lec18.html"><a href="lec18.html"><i class="fa fa-check"></i><b>18</b> Polynomial Schemes</a></li>
 <li class="chapter" data-level="19" data-path="lec19.html"><a href="lec19.html"><i class="fa fa-check"></i><b>19</b> Commutative Association Schemes</a></li>
@@ -129,13 +129,13 @@ div.csl-indent {
 <li class="chapter" data-level="24" data-path="lec24.html"><a href="lec24.html"><i class="fa fa-check"></i><b>24</b> Balanced Conditions, I</a></li>
 <li class="chapter" data-level="25" data-path="lec25.html"><a href="lec25.html"><i class="fa fa-check"></i><b>25</b> Balanced Conditions, II</a></li>
 <li class="chapter" data-level="26" data-path="lec26.html"><a href="lec26.html"><i class="fa fa-check"></i><b>26</b> Representation Diagrams</a></li>
-<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>-and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
+<li class="chapter" data-level="27" data-path="lec27.html"><a href="lec27.html"><i class="fa fa-check"></i><b>27</b> <span class="math inline">\(P\)</span>- and <span class="math inline">\(Q\)</span>-Polynomial Schemes</a></li>
 <li class="chapter" data-level="28" data-path="lec28.html"><a href="lec28.html"><i class="fa fa-check"></i><b>28</b> The First Eigenspace of a <span class="math inline">\(Q\)</span>-DRG</a></li>
 <li class="chapter" data-level="29" data-path="lec29.html"><a href="lec29.html"><i class="fa fa-check"></i><b>29</b> Tridiagonal Pair <span class="math inline">\(A, A^*\)</span></a></li>
 <li class="chapter" data-level="30" data-path="lec30.html"><a href="lec30.html"><i class="fa fa-check"></i><b>30</b> <span class="math inline">\(R, F, L\)</span> Matrices</a></li>
 <li class="chapter" data-level="31" data-path="lec31.html"><a href="lec31.html"><i class="fa fa-check"></i><b>31</b> The “Inverse” of <span class="math inline">\(R\)</span></a></li>
 <li class="chapter" data-level="32" data-path="lec32.html"><a href="lec32.html"><i class="fa fa-check"></i><b>32</b> Irreducible Modules of Endpoint <span class="math inline">\(i\)</span></a></li>
-<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstitutent</a></li>
+<li class="chapter" data-level="33" data-path="lec33.html"><a href="lec33.html"><i class="fa fa-check"></i><b>33</b> Algebra on First Subconstituent</a></li>
 <li class="chapter" data-level="34" data-path="lec34.html"><a href="lec34.html"><i class="fa fa-check"></i><b>34</b> Modules of Endpoint One</a></li>
 <li class="chapter" data-level="35" data-path="lec35.html"><a href="lec35.html"><i class="fa fa-check"></i><b>35</b> <span class="math inline">\(\dim E\)</span><sub>1</sub><sup>*</sup><span class="math inline">\(TE\)</span><sub>1</sub><sup>*</sup> <span class="math inline">\(\leq 5\)</span></a></li>
 <li class="chapter" data-level="36" data-path="lec36.html"><a href="lec36.html"><i class="fa fa-check"></i><b>36</b> Dual Endpoint</a></li>
@@ -188,10 +188,10 @@ Observe that
 <span class="math display">\[\tilde{W} = E^*_rW + \cdots + E^*_jW\]</span>
 is <span class="math inline">\(T\)</span>-invariant with
 <span class="math display">\[0 \subsetneq \tilde{W} \subsetneq W.\]</span>
-Becase <span class="math inline">\(A\tilde{W} \subseteq \tilde{W}\)</span> since <span class="math inline">\(AE_j^*W \subseteq E^*_{j-1}W + E^*_jW\)</span>,
+Because <span class="math inline">\(A\tilde{W} \subseteq \tilde{W}\)</span> (since <span class="math inline">\(AE_j^*W \subseteq E^*_{j-1}W + E^*_jW\)</span>) and
 <span class="math display">\[E_k^*\tilde{W} \subseteq \tilde{W} \quad\text{for all }\; k,\]</span>
-we have <span class="math inline">\(T\tilde{W} \subseteq{W}\)</span>.</p>
-<p>Suppose <span class="math inline">\(E_{i-1}^*AE_i^*W = 0\)</span> for some <span class="math inline">\(i\)</span> with <span class="math inline">\(r \leq i &lt; r+d\)</span>.</p>
+we have <span class="math inline">\(T\tilde{W} \subseteq \tilde{W}\)</span>.</p>
+<p>Suppose <span class="math inline">\(E_{i-1}^*AE_i^*W = 0\)</span> for some <span class="math inline">\(i\)</span> with <span class="math inline">\(r &lt; i \leq r+d\)</span>.</p>
 <p>Similarly,
 <span class="math display">\[\tilde{W} = E^*_iW + \cdots + E^*_{r+d}W\]</span>
 is a <span class="math inline">\(T\)</span>-module with <span class="math inline">\(0\subsetneq \tilde{W} \subsetneq W\)</span>.</p>
@@ -212,18 +212,18 @@ X &amp; = \{a_1\cdots a_D\mid a_i\in \{1, -1\}, 1\leq i\leq D\},\\
 E &amp; = \{xy\mid x, y\in X, \; x, y \;\text{ differ in exactly 1 coordinate}\}.
 \end{align}\]</span>
 Find <span class="math inline">\(T\)</span>-modules.</p>
-<p>Claim: <span class="math inline">\(H(D,2)\)</span> is bipartite with a partition <span class="math inline">\(X = X^+ \cup X^-\)</span>, where
+<p>Claim: <span class="math inline">\(H(D,2)\)</span> is bipartite with a bipartition <span class="math inline">\(X = X^+ \cup X^-\)</span>, where
 <span class="math display">\[\begin{align}
 X^+ &amp; = \{a_1\cdots a_D\in X\mid \prod a_i &gt; 0\}\\
 X^- &amp; = \{a_1\cdots a_D \in X \mid \prod a_i &lt; 0\}
 \end{align}\]</span></p>
 <p>Observe: for all <span class="math inline">\(y, z\in X\)</span>,
-<span class="math display">\[\partial(y,z) = i \Leftrightarrow y, z \; \text{ differ in exactly in }\; i\; \text{ coorinates with }\; 0\leq i\leq D.\]</span>
-Here, the diameter of <span class="math inline">\(H(D, 2) = D = d\)</span> for all <span class="math inline">\(x\in X\)</span>.</p>
+<span class="math display">\[\partial(y,z) = i \Leftrightarrow y, z \; \text{ differ in exactly }\; i\; \text{ coordinates with }\; 0\leq i\leq D.\]</span>
+Here, the diameter of <span class="math inline">\(H(D, 2) = D = d(x)\)</span> for all <span class="math inline">\(x\in X\)</span>.</p>
 <div class="theorem">
 <p><span id="thm:hd2-modules" class="theorem"><strong>Theorem 5.1  </strong></span>Let <span class="math inline">\(\Gamma = H(D,2)\)</span> be as above. Fix <span class="math inline">\(x\in X\)</span>, and write <span class="math inline">\(E_i^* = E^*_i(x)\)</span>, and <span class="math inline">\(T = T(x)\)</span>.</p>
 <p>Let <span class="math inline">\(W\)</span> be an irreducible <span class="math inline">\(T\)</span>-module with endpoint <span class="math inline">\(r\)</span>, and diameter <span class="math inline">\(d\)</span> with <span class="math inline">\(0\leq r \leq r+d\leq D\)</span>.</p>
-<div class="line-block"><span class="math inline">\((i)\)</span> <span class="math inline">\(W\)</span> has a basis <span class="math inline">\(w_0, w_1, \ldots, w_d\)</span> with <span class="math inline">\(w_i\in E^*_{i+r}W\)</span> for <span class="math inline">\(0\leq i\leq d\)</span>. With respect to which the matrix representing <span class="math inline">\(A\)</span> is</div>
+<div class="line-block"><span class="math inline">\((i)\)</span> <span class="math inline">\(W\)</span> has a basis <span class="math inline">\(w_0, w_1, \ldots, w_d\)</span> with <span class="math inline">\(w_i\in E^*_{i+r}W\)</span> for <span class="math inline">\(0\leq i\leq d\)</span>, with respect to which the matrix representing <span class="math inline">\(A\)</span> is</div>
 <p><span class="math display">\[
 \begin{pmatrix}
 0 &amp; d &amp; 0 &amp; \cdots &amp; 0 &amp; 0 &amp; 0\\
@@ -237,9 +237,9 @@ Here, the diameter of <span class="math inline">\(H(D, 2) = D = d\)</span> for a
 \end{pmatrix}
 \]</span></p>
 <div class="line-block"><span class="math inline">\((ii)\)</span> <span class="math inline">\(d= D-2r\)</span>. In particular, <span class="math inline">\(0\leq r\leq D/2\)</span>.</div>
-<div class="line-block"><span class="math inline">\((iii)\)</span> Let <span class="math inline">\(W&#39;\)</span> denote an irreducible <span class="math inline">\(T\)</span>-module with endpoint <span class="math inline">\(r&#39;\)</span>. Then <span class="math inline">\(W\)</span> and <span class="math inline">\(W&#39;\)</span> are isormorphic as <span class="math inline">\(T\)</span>-modules if and only if <span class="math inline">\(r = r&#39;\)</span>.</div>
+<div class="line-block"><span class="math inline">\((iii)\)</span> Let <span class="math inline">\(W&#39;\)</span> denote an irreducible <span class="math inline">\(T\)</span>-module with endpoint <span class="math inline">\(r&#39;\)</span>. Then <span class="math inline">\(W\)</span> and <span class="math inline">\(W&#39;\)</span> are isomorphic as <span class="math inline">\(T\)</span>-modules if and only if <span class="math inline">\(r = r&#39;\)</span>.</div>
 <div class="line-block"><span class="math inline">\((iv)\)</span> The multiplicity of the irreducible <span class="math inline">\(T\)</span>-module with endpoint <span class="math inline">\(r\)</span> is</div>
-<p><span class="math display">\[\binom{D}{r} - \binom{D}{r-1} \quad \text{if } 1\leq r \leq R/2,\]</span>
+<p><span class="math display">\[\binom{D}{r} - \binom{D}{r-1} \quad \text{if } 1\leq r \leq D/2,\]</span>
 and <span class="math inline">\(1\)</span> if <span class="math inline">\(r = 0\)</span>.</p>
 </div>
 <div class="proof">
@@ -247,11 +247,11 @@ and <span class="math inline">\(1\)</span> if <span class="math inline">\(r = 0\
 <p>Hence without loss of generality, we may assume that
 <span class="math inline">\(x = \overbrace{11\cdots 1}^{D}\)</span>.</p>
 <p>Notation: Set <span class="math inline">\(\Omega = \{1, 2, \ldots, D\}\)</span>. For every subset <span class="math inline">\(S \subseteq \Omega\)</span>, let
-<span class="math display">\[\hat{S} = a_1\cdots a_d \in X \quad a_i = \begin{cases} -1 &amp; \text{if }\; i\in S\\ 1 &amp; \text{if } i\not\in S.\end{cases}\]</span>
+<span class="math display">\[\hat{S} = a_1\cdots a_D \in X, \quad \text{where }\; a_i = \begin{cases} -1 &amp; \text{if }\; i\in S\\ 1 &amp; \text{if } i\not\in S.\end{cases}\]</span>
 In particular, <span class="math inline">\(\hat{\emptyset} = x\)</span> and
 <span class="math display">\[|S| = i \Leftrightarrow \partial(x, \hat{S}) = i \Leftrightarrow \hat{S}\in E^*_iV.\]</span>
 For all <span class="math inline">\(S, T\subseteq \Omega\)</span>, we say <span class="math inline">\(S\)</span> covers <span class="math inline">\(T\)</span> if and only if <span class="math inline">\(S\supseteq T\)</span> and <span class="math inline">\(|S| = |T| +1\)</span>.</p>
-<p>Observe that <span class="math inline">\(\hat{S}, \hat{T}\)</span> are adjacent in <span class="math inline">\(\Gamma\)</span> if and only if either <span class="math inline">\(T\)</span> coverse <span class="math inline">\(S\)</span> or <span class="math inline">\(S\)</span> coverr <span class="math inline">\(T\)</span>.</p>
+<p>Observe that <span class="math inline">\(\hat{S}, \hat{T}\)</span> are adjacent in <span class="math inline">\(\Gamma\)</span> if and only if either <span class="math inline">\(T\)</span> covers <span class="math inline">\(S\)</span> or <span class="math inline">\(S\)</span> covers <span class="math inline">\(T\)</span>.</p>
 <p>Define the ‘raising matrix’
 <span class="math display">\[R = \sum_{i=0}^D E^*_{i+1}AE^*_i.\]</span></p>
 <p>Observe that
@@ -276,10 +276,10 @@ Indeed for any <span class="math inline">\(S\subseteq \Omega\)</span>,
 <div class="line-block"><span class="math inline">\((a)\)</span> <span class="math inline">\(LR - RL = A^*\)</span>.<br />
 <span class="math inline">\((b)\)</span> <span class="math inline">\(A^*L - LA^* = 2L\)</span>.<br />
 <span class="math inline">\((c)\)</span> <span class="math inline">\(A^*R - RA^* = -2R\)</span>.</div>
-<p>In particular <span class="math inline">\(\mathrm{Span}(R,L, A^*)\)</span> is a ’representation of Lie algebra <span class="math inline">\(\mathrm{sl}_2(\mathbb{C})\)</span>.</p>
+<p>In particular <span class="math inline">\(\mathrm{Span}(R,L, A^*)\)</span> is a representation of the Lie algebra <span class="math inline">\(\mathrm{sl}_2(\mathbb{C})\)</span>.</p>
 <div class="hs" name="Lie Algebra sl2(C)">
 <p><strong>HS MEMO</strong></p>
-<p><span class="math display">\[\mathrm{sl}_2(\mathbb{C}) = \{X\mid \mathrm{Mat}(\mathbb{C} \mid \mathrm{tr}(X) = 0\}.\]</span>
+<p><span class="math display">\[\mathrm{sl}_2(\mathbb{C}) = \{X\in \mathrm{Mat}_2(\mathbb{C}) \mid \mathrm{tr}(X) = 0\}.\]</span>
 For <span class="math inline">\(X, Y\in \mathrm{sl}_2(\mathbb{C})\)</span>, define a binary operation <span class="math inline">\([X, Y] = XY - YX\)</span>.
 <span class="math display">\[A^*\sim \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1\end{pmatrix}, \quad L\sim \begin{pmatrix} 0 &amp; 1 \\ 0 &amp; 0\end{pmatrix}, \quad R\sim \begin{pmatrix} 0 &amp; 0 \\ 1 &amp; 0\end{pmatrix}.\]</span>
 Then these satisfy the relations <span class="math inline">\((a)\)</span> - <span class="math inline">\((c)\)</span> above.</p>
@@ -318,18 +318,18 @@ Define
 <span class="math display">\[w_i = \frac{1}{i!}R^iw \in E^*_{r+i}W \quad (0\leq i \leq d).\]</span>
 Then,
 <span class="math display">\[\begin{align}
-Rw_i &amp; = (i+1)w_{i+1}\quad (0\leq i \leq d)\\
+Rw_i &amp; = (i+1)w_{i+1}\quad (0\leq i \leq d-1)\\
 Rw_d &amp; = 0 \quad (\text{by definition of }d)
 \end{align}\]</span></p>
 <p>Claim: <span class="math inline">\(Lw_0 = 0\)</span> and
 <span class="math display">\[Lw_i = (D-2r-i+1)w_{i-1} \quad (1\leq i\leq d).\]</span></p>
 <p><em>Pf.</em> We prove by induction on <span class="math inline">\(i\)</span>.
-The case <span class="math inline">\(i=0\)</span> is trivial, and the case <span class="math inline">\(i=1\)</span> follows from above claim.
+The case <span class="math inline">\(i=0\)</span> is trivial, and the case <span class="math inline">\(i=1\)</span> follows from the above claim.
 Let <span class="math inline">\(i\geq 2\)</span>,
 <span class="math display">\[\begin{align}
 Lw_i &amp; = \frac{1}{i}LRw_{i-1} = \frac{1}{i}(A^*+RL)w_{i-1} \quad (\text{by Claim (a)})\\
 &amp; \quad \text{(by induction hypothesis)}\\
-&amp; = \frac{1}{i}((D-2(r+i-1))w_{i-1} + (D-2r-(i-1)+1)Rw_{i-2} \quad (Rw_{i-2} = (i-1)w_{i-1})\\
+&amp; = \frac{1}{i}((D-2(r+i-1))w_{i-1} + (D-2r-(i-1)+1)Rw_{i-2}) \quad (Rw_{i-2} = (i-1)w_{i-1})\\
 &amp; = \frac{1}{i}i(D-2r-i+1)w_{i-1}\\
 &amp; = (D-2r-i+1)w_{i-1}.
 \end{align}\]</span></p>
@@ -352,7 +352,7 @@ By <span class="math inline">\((a)\)</span>,
 &amp; = (d+2r-D)(d+1)w_d.
 \end{align}\]</span>
 Hence <span class="math inline">\(d = D-2r\)</span>.</p>
-<p>Therefore, with respect to a bais <span class="math inline">\(w_0, w_1, \ldots, w_d\)</span>,
+<p>Therefore, with respect to the basis <span class="math inline">\(w_0, w_1, \ldots, w_d\)</span>,
 <span class="math inline">\(A = L+R\)</span>, <span class="math inline">\(w_{-1} = w_{d+1} = 0\)</span>,
 <span class="math display">\[Lw_i = (d-i+1)w_{i-1}, \quad Rw_i = (i+1)w_{i+1}.\]</span>
 <span class="math display">\[L = \begin{pmatrix} 0 &amp; d &amp; 0 &amp; \cdots &amp; 0 &amp; 0\\
@@ -364,7 +364,7 @@ Hence <span class="math inline">\(d = D-2r\)</span>.</p>
 R = \begin{pmatrix} 0 &amp; 0 &amp; 0 &amp; \cdots &amp; 0 &amp; 0\\
 1 &amp; 0 &amp; 0 &amp; \cdots &amp; 0 &amp; 0\\
 0 &amp; 2 &amp; 0 &amp; \cdots &amp; \vdots &amp; \vdots\\
-\vdots &amp; \vdots &amp; \ddots  &amp; \ddots &amp; 0 &amp; 1\\
+\vdots &amp; \vdots &amp; \ddots  &amp; \ddots &amp; 0 &amp; 0\\
 0 &amp; 0 &amp; 0 &amp; \cdots &amp; d &amp; 0
 \end{pmatrix}.\]</span>
 This completes the proof of <span class="math inline">\((i)\)</span> and <span class="math inline">\((ii)\)</span>.</p>
@@ -391,42 +391,42 @@ This completes the proof of <span class="math inline">\((i)\)</span> and <span c
 <script>
 gitbook.require(["gitbook"], function(gitbook) {
 gitbook.start({
-"sharing": {
-"github": false,
-"facebook": true,
-"twitter": true,
-"linkedin": false,
-"weibo": false,
-"instapaper": false,
-"vk": false,
-"whatsapp": false,
-"all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
-},
-"fontsettings": {
-"theme": "white",
-"family": "sans",
-"size": 2
-},
-"edit": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/05-lecture5.Rmd",
-"text": "Edit"
-},
-"history": {
-"link": null,
-"text": null
-},
-"view": {
-"link": "https://github.com/icu-hsuzuki/t-algebra/master/05-lecture5.Rmd",
-"text": null
-},
-"download": ["t-algebra.pdf"],
-"search": {
-"engine": "fuse",
-"options": null
-},
-"toc": {
-"collapse": "subsection"
-}
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/edit/master/05-lecture5.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/icu-hsuzuki/t-algebra/master/05-lecture5.Rmd",
+    "text": null
+  },
+  "download": ["t-algebra.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
 });
 });
 </script>
